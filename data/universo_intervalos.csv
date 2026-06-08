@@ -1,0 +1,749 @@
+Ticker,Setor,Subsetor,Data de entrada no indice,Data de saida do indice,Inicio na janela,Na composicao atual
+A,Health Care,Life Sciences Tools & Services,2000-06-05,N/A,2015-01-01,Sim
+AA,N/D,N/D,anterior a 2015-01-01,2016-11-01,2015-01-01,Nao
+AAL,N/D,N/D,2015-03-23,2024-09-23,2015-03-23,Nao
+AAP,N/D,N/D,2015-07-08,2023-08-25,2015-07-08,Nao
+AAPL,Information Technology,"Technology Hardware, Storage & Peripherals",1982-11-30,N/A,2015-01-01,Sim
+ABBV,Health Care,Biotechnology,2012-12-31,N/A,2015-01-01,Sim
+ABMD,N/D,N/D,2018-05-31,2022-12-22,2018-05-31,Nao
+ABNB,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2023-09-18,N/A,2023-09-18,Sim
+ABT,Health Care,Health Care Equipment,1957-03-04,N/A,2015-01-01,Sim
+ACE,N/D,N/D,anterior a 2015-01-01,2016-01-19,2015-01-01,Nao
+ACGL,Financials,Property & Casualty Insurance,2022-11-01,N/A,2022-11-01,Sim
+ACN,Information Technology,IT Consulting & Other Services,2011-07-06,N/A,2015-01-01,Sim
+ADBE,Information Technology,Application Software,1997-05-05,N/A,2015-01-01,Sim
+ADI,Information Technology,Semiconductors,1999-10-12,N/A,2015-01-01,Sim
+ADM,Consumer Staples,Agricultural Products & Services,1957-03-04,N/A,2015-01-01,Sim
+ADP,Industrials,Human Resource & Employment Services,1981-03-31,N/A,2015-01-01,Sim
+ADS,N/D,N/D,anterior a 2015-01-01,2020-06-22,2015-01-01,Nao
+ADSK,Information Technology,Application Software,1989-12-01,N/A,2015-01-01,Sim
+ADT,N/D,N/D,anterior a 2015-01-01,2016-05-03,2015-01-01,Nao
+AEE,Utilities,Multi-Utilities,1991-09-19,N/A,2015-01-01,Sim
+AEP,Utilities,Electric Utilities,1957-03-04,N/A,2015-01-01,Sim
+AES,Utilities,Independent Power Producers & Energy Traders,1998-10-02,N/A,2015-01-01,Sim
+AET,N/D,N/D,anterior a 2015-01-01,2018-12-03,2015-01-01,Nao
+AFL,Financials,Life & Health Insurance,1999-05-28,N/A,2015-01-01,Sim
+AGN,N/D,N/D,anterior a 2015-01-01,2015-03-23,2015-01-01,Nao
+AIG,Financials,Multi-line Insurance,1980-03-31,N/A,2015-01-01,Sim
+AIV,N/D,N/D,anterior a 2015-01-01,2020-12-21,2015-01-01,Nao
+AIZ,Financials,Multi-line Insurance,2007-04-10,N/A,2015-01-01,Sim
+AJG,Financials,Insurance Brokers,2016-05-31,N/A,2016-05-31,Sim
+AKAM,Information Technology,Internet Services & Infrastructure,2007-07-12,N/A,2015-01-01,Sim
+ALB,Materials,Specialty Chemicals,2016-07-01,N/A,2016-07-01,Sim
+ALGN,Health Care,Health Care Supplies,2017-06-19,N/A,2017-06-19,Sim
+ALK,N/D,N/D,2016-05-13,2023-12-18,2016-05-13,Nao
+ALL,Financials,Property & Casualty Insurance,1995-07-13,N/A,2015-01-01,Sim
+ALLE,Industrials,Building Products,2013-12-02,N/A,2015-01-01,Sim
+ALTR,N/D,N/D,anterior a 2015-01-01,2015-12-29,2015-01-01,Nao
+ALXN,N/D,N/D,anterior a 2015-01-01,2021-07-21,2015-01-01,Nao
+AMAT,Information Technology,Semiconductor Materials & Equipment,1995-03-16,N/A,2015-01-01,Sim
+AMCR,Materials,Paper & Plastic Packaging Products & Materials,2019-06-11,N/A,2019-06-11,Sim
+AMD,Information Technology,Semiconductors,2017-03-20,N/A,2017-03-20,Sim
+AME,Industrials,Electrical Components & Equipment,2013-09-23,N/A,2015-01-01,Sim
+AMG,N/D,N/D,anterior a 2015-01-01,2019-12-23,2015-01-01,Nao
+AMGN,Health Care,Biotechnology,1992-01-02,N/A,2015-01-01,Sim
+AMP,Financials,Asset Management & Custody Banks,2005-10-03,N/A,2015-01-01,Sim
+AMT,Real Estate,Telecom Tower REITs,2007-11-19,N/A,2015-01-01,Sim
+AMTM,N/D,N/D,2024-09-30,2024-12-23,2024-09-30,Nao
+AMZN,Consumer Discretionary,Broadline Retail,2005-11-18,N/A,2015-01-01,Sim
+AN,N/D,N/D,anterior a 2015-01-01,2017-08-08,2015-01-01,Nao
+ANDV,N/D,N/D,anterior a 2015-01-01,2018-10-01,2015-01-01,Nao
+ANET,Information Technology,Communications Equipment,2018-08-28,N/A,2018-08-28,Sim
+ANSS,N/D,N/D,2017-06-19,2025-07-18,2017-06-19,Nao
+AON,Financials,Insurance Brokers,1996-04-23,N/A,2015-01-01,Sim
+AOS,Industrials,Building Products,2017-07-26,N/A,2017-07-26,Sim
+APA,Energy,Oil & Gas Exploration & Production,1997-07-28,N/A,2015-01-01,Sim
+APC,N/D,N/D,anterior a 2015-01-01,2019-08-09,2015-01-01,Nao
+APD,Materials,Industrial Gases,1985-04-30,N/A,2015-01-01,Sim
+APH,Information Technology,Electronic Components,2008-09-30,N/A,2015-01-01,Sim
+APO,Financials,Asset Management & Custody Banks,2024-12-23,N/A,2024-12-23,Sim
+APP,Information Technology,Application Software,2025-09-22,N/A,2025-09-22,Sim
+APTV,Consumer Discretionary,Automotive Parts & Equipment,2012-12-24,N/A,2015-01-01,Sim
+ARE,Real Estate,Office REITs,2017-03-20,N/A,2017-03-20,Sim
+ARES,Financials,Asset Management & Custody Banks,2025-12-11,N/A,2025-12-11,Sim
+ARG,N/D,N/D,anterior a 2015-01-01,2016-05-23,2015-01-01,Nao
+ARNC,N/D,N/D,2016-11-01,2020-04-01,2016-11-01,Nao
+ATI,N/D,N/D,anterior a 2015-01-01,2015-07-02,2015-01-01,Nao
+ATO,Utilities,Gas Utilities,2019-02-15,N/A,2019-02-15,Sim
+ATVI,N/D,N/D,2015-08-28,2023-10-18,2015-08-28,Nao
+AVB,Real Estate,Multi-Family Residential REITs,2007-01-10,N/A,2015-01-01,Sim
+AVGO,Information Technology,Semiconductors,2014-05-08,N/A,2015-01-01,Sim
+AVP,N/D,N/D,anterior a 2015-01-01,2015-03-23,2015-01-01,Nao
+AVY,Materials,Paper & Plastic Packaging Products & Materials,1987-12-31,N/A,2015-01-01,Sim
+AWK,Utilities,Water Utilities,2016-03-04,N/A,2016-03-04,Sim
+AXON,Industrials,Aerospace & Defense,2023-05-04,N/A,2023-05-04,Sim
+AXP,Financials,Consumer Finance,1976-06-30,N/A,2015-01-01,Sim
+AYI,N/D,N/D,2016-05-03,2018-06-18,2016-05-03,Nao
+AZO,Consumer Discretionary,Automotive Retail,1997-01-02,N/A,2015-01-01,Sim
+BA,Industrials,Aerospace & Defense,1957-03-04,N/A,2015-01-01,Sim
+BAC,Financials,Diversified Banks,1976-06-30,N/A,2015-01-01,Sim
+BALL,Materials,"Metal, Glass & Plastic Containers",1984-10-31,N/A,2015-01-01,Sim
+BAX,Health Care,Health Care Equipment,1972-09-30,N/A,2015-01-01,Sim
+BBBY,N/D,N/D,anterior a 2015-01-01,2017-07-26,2015-01-01,Nao
+BBWI,N/D,N/D,anterior a 2015-01-01,2024-10-01,2015-01-01,Nao
+BBY,Consumer Discretionary,Computer & Electronics Retail,1999-06-29,N/A,2015-01-01,Sim
+BCR,N/D,N/D,anterior a 2015-01-01,2018-01-03,2015-01-01,Nao
+BDX,Health Care,Health Care Equipment,1972-09-30,N/A,2015-01-01,Sim
+BEN,Financials,Asset Management & Custody Banks,1998-04-30,N/A,2015-01-01,Sim
+BF.B,Consumer Staples,Distillers & Vintners,1982-10-31,N/A,2015-01-01,Sim
+BG,Consumer Staples,Agricultural Products & Services,2023-03-15,N/A,2023-03-15,Sim
+BHF,N/D,N/D,2017-08-08,2019-04-02,2017-08-08,Nao
+BHI,N/D,N/D,anterior a 2015-01-01,2017-07-07,2015-01-01,Nao
+BIIB,Health Care,Biotechnology,2003-11-13,N/A,2015-01-01,Sim
+BIO,N/D,N/D,2020-06-22,2024-09-23,2020-06-22,Nao
+BKNG,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2009-11-06,N/A,2015-01-01,Sim
+BKR,Energy,Oil & Gas Equipment & Services,2017-07-07,N/A,2017-07-07,Sim
+BLDR,Industrials,Building Products,2023-12-18,N/A,2023-12-18,Sim
+BLK,Financials,Asset Management & Custody Banks,2011-04-04,N/A,2015-01-01,Sim
+BMS,N/D,N/D,2019-06-07,2019-06-11,2019-06-07,Nao
+BMY,Health Care,Pharmaceuticals,1957-03-04,N/A,2015-01-01,Sim
+BNY,Financials,Asset Management & Custody Banks,1995-03-31,N/A,2015-01-01,Sim
+BR,Industrials,Data Processing & Outsourced Services,2018-06-18,N/A,2018-06-18,Sim
+BRCM,N/D,N/D,anterior a 2015-01-01,2016-02-01,2015-01-01,Nao
+BRK.B,Financials,Multi-Sector Holdings,2010-02-16,N/A,2015-01-01,Sim
+BRO,Financials,Insurance Brokers,2021-09-20,N/A,2021-09-20,Sim
+BSX,Health Care,Health Care Equipment,1995-02-24,N/A,2015-01-01,Sim
+BWA,N/D,N/D,anterior a 2015-01-01,2025-03-24,2015-01-01,Nao
+BX,Financials,Asset Management & Custody Banks,2023-09-18,N/A,2023-09-18,Sim
+BXLT,N/D,N/D,2015-07-01,2016-06-03,2015-07-01,Nao
+BXP,Real Estate,Office REITs,2006-04-03,N/A,2015-01-01,Sim
+C,Financials,Diversified Banks,1988-05-31,N/A,2015-01-01,Sim
+CA,N/D,N/D,anterior a 2015-01-01,2018-11-06,2015-01-01,Nao
+CAG,Consumer Staples,Packaged Foods & Meats,1983-08-31,N/A,2015-01-01,Sim
+CAH,Health Care,Health Care Distributors,1997-05-27,N/A,2015-01-01,Sim
+CAM,N/D,N/D,anterior a 2015-01-01,2016-04-04,2015-01-01,Nao
+CARR,Industrials,Building Products,2020-04-03,N/A,2020-04-03,Sim
+CASY,Consumer Staples,Food Retail,2026-04-09,N/A,2026-04-09,Sim
+CAT,Industrials,Construction Machinery & Heavy Transportation Equipment,1957-03-04,N/A,2015-01-01,Sim
+CB,Financials,Property & Casualty Insurance,2010-07-15,N/A,2015-01-01,Sim
+CBOE,Financials,Financial Exchanges & Data,2017-03-01,N/A,2017-03-01,Sim
+CBRE,Real Estate,Real Estate Services,2006-11-10,N/A,2015-01-01,Sim
+CCE,N/D,N/D,anterior a 2015-01-01,2016-05-31,2015-01-01,Nao
+CCI,Real Estate,Telecom Tower REITs,2012-03-14,N/A,2015-01-01,Sim
+CCL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1998-12-22,N/A,2015-01-01,Sim
+CDAY,N/D,N/D,2021-09-20,N/A,2021-09-20,Nao
+CDNS,Information Technology,Application Software,2017-09-18,N/A,2017-09-18,Sim
+CDW,Information Technology,Technology Distributors,2019-09-23,N/A,2019-09-23,Sim
+CE,N/D,N/D,2018-12-24,2025-03-24,2018-12-24,Nao
+CEG,Utilities,Electric Utilities,2022-02-02,N/A,2022-02-02,Sim
+CELG,N/D,N/D,anterior a 2015-01-01,2019-11-21,2015-01-01,Nao
+CERN,N/D,N/D,anterior a 2015-01-01,2022-06-08,2015-01-01,Nao
+CF,Materials,Fertilizers & Agricultural Chemicals,2008-08-27,N/A,2015-01-01,Sim
+CFG,Financials,Regional Banks,2016-02-01,N/A,2016-02-01,Sim
+CFN,N/D,N/D,anterior a 2015-01-01,2015-03-18,2015-01-01,Nao
+CHD,Consumer Staples,Household Products,2015-12-29,N/A,2015-12-29,Sim
+CHK,N/D,N/D,anterior a 2015-01-01,2018-03-19,2015-01-01,Nao
+CHRW,Industrials,Air Freight & Logistics,2007-03-02,N/A,2015-01-01,Sim
+CHTR,Communication Services,Cable & Satellite,2016-09-08,N/A,2016-09-08,Sim
+CI,Health Care,Health Care Services,1976-06-30,N/A,2015-01-01,Sim
+CIEN,Information Technology,Communications Equipment,2026-02-09,N/A,2026-02-09,Sim
+CINF,Financials,Property & Casualty Insurance,1997-12-18,N/A,2015-01-01,Sim
+CL,Consumer Staples,Household Products,1957-03-04,N/A,2015-01-01,Sim
+CLX,Consumer Staples,Household Products,1969-03-31,N/A,2015-01-01,Sim
+CMA,N/D,N/D,anterior a 2015-01-01,2024-06-24,2015-01-01,Nao
+CMCSA,Communication Services,Cable & Satellite,2002-11-19,N/A,2015-01-01,Sim
+CMCSK,N/D,N/D,2015-09-18,2015-12-15,2015-09-18,Nao
+CME,Financials,Financial Exchanges & Data,2006-08-11,N/A,2015-01-01,Sim
+CMG,Consumer Discretionary,Restaurants,2011-04-28,N/A,2015-01-01,Sim
+CMI,Industrials,Construction Machinery & Heavy Transportation Equipment,1965-03-31,N/A,2015-01-01,Sim
+CMS,Utilities,Multi-Utilities,1957-03-04,N/A,2015-01-01,Sim
+CNC,Health Care,Managed Health Care,2016-03-30,N/A,2016-03-30,Sim
+CNP,Utilities,Multi-Utilities,1985-07-31,N/A,2015-01-01,Sim
+CNX,N/D,N/D,anterior a 2015-01-01,2016-03-04,2015-01-01,Nao
+COF,Financials,Consumer Finance,1998-07-01,N/A,2015-01-01,Sim
+COHR,Information Technology,Electronic Components,2026-03-23,N/A,2026-03-23,Sim
+COIN,Financials,Financial Exchanges & Data,2025-05-19,N/A,2025-05-19,Sim
+COL,N/D,N/D,anterior a 2015-01-01,2018-12-03,2015-01-01,Nao
+COO,Health Care,Health Care Supplies,2016-09-22,N/A,2016-09-22,Sim
+COP,Energy,Oil & Gas Exploration & Production,1957-03-04,N/A,2015-01-01,Sim
+COR,Health Care,Health Care Distributors,2001-08-30,N/A,2015-01-01,Sim
+COST,Consumer Staples,Consumer Staples Merchandise Retail,1993-10-01,N/A,2015-01-01,Sim
+COTY,N/D,N/D,2016-09-30,2020-09-21,2016-09-30,Nao
+COV,N/D,N/D,anterior a 2015-01-01,2015-01-27,2015-01-01,Nao
+CPAY,Financials,Transaction & Payment Processing Services,2018-06-20,N/A,2015-01-01,Sim
+CPB,Consumer Staples,Packaged Foods & Meats,1957-03-04,N/A,2015-01-01,Sim
+CPGX,N/D,N/D,2015-07-02,2016-07-05,2015-07-02,Nao
+CPRI,N/D,N/D,anterior a 2015-01-01,2020-05-12,2015-01-01,Nao
+CPRT,Industrials,Diversified Support Services,2018-07-02,N/A,2018-07-02,Sim
+CPT,Real Estate,Multi-Family Residential REITs,2022-04-04,N/A,2022-04-04,Sim
+CRH,Materials,Construction Materials,2025-12-22,N/A,2025-12-22,Sim
+CRL,Health Care,Life Sciences Tools & Services,2021-05-14,N/A,2021-05-14,Sim
+CRM,Information Technology,Application Software,2008-09-15,N/A,2015-01-01,Sim
+CRWD,Information Technology,Systems Software,2024-06-24,N/A,2024-06-24,Sim
+CSC,N/D,N/D,anterior a 2015-01-01,2015-12-01,2015-01-01,Nao
+CSCO,Information Technology,Communications Equipment,1993-12-01,N/A,2015-01-01,Sim
+CSGP,Real Estate,Real Estate Services,2022-09-19,N/A,2022-09-19,Sim
+CSRA,N/D,N/D,2015-12-01,2018-04-04,2015-12-01,Nao
+CSX,Industrials,Rail Transportation,1957-03-04,N/A,2015-01-01,Sim
+CTAS,Industrials,Diversified Support Services,2001-03-01,N/A,2015-01-01,Sim
+CTLT,N/D,N/D,2020-09-21,2024-12-23,2020-09-21,Nao
+CTRA,N/D,N/D,anterior a 2015-01-01,2026-05-07,2015-01-01,Nao
+CTSH,Information Technology,IT Consulting & Other Services,2006-11-17,N/A,2015-01-01,Sim
+CTVA,Materials,Fertilizers & Agricultural Chemicals,2019-06-03,N/A,2019-06-03,Sim
+CTXS,N/D,N/D,anterior a 2015-01-01,2022-10-03,2015-01-01,Nao
+CVC,N/D,N/D,anterior a 2015-01-01,2016-06-22,2015-01-01,Nao
+CVNA,Consumer Discretionary,Automotive Retail,2025-12-22,N/A,2025-12-22,Sim
+CVS,Health Care,Health Care Services,1957-03-04,N/A,2015-01-01,Sim
+CVX,Energy,Integrated Oil & Gas,1957-03-04,N/A,2015-01-01,Sim
+CXO,N/D,N/D,2016-02-22,2021-01-21,2016-02-22,Nao
+CZR,N/D,N/D,2021-03-22,2025-09-22,2021-03-22,Nao
+D,Utilities,Multi-Utilities,2016-11-30,N/A,2015-01-01,Sim
+DAL,Industrials,Passenger Airlines,2013-09-11,N/A,2015-01-01,Sim
+DASH,Consumer Discretionary,Specialized Consumer Services,2025-03-24,N/A,2025-03-24,Sim
+DAY,N/D,N/D,anterior a 2015-01-01,2026-02-09,2015-01-01,Nao
+DD,Materials,Specialty Chemicals,2019-06-03,2017-09-01,2015-01-01,Sim
+DD,Materials,Specialty Chemicals,2019-06-03,N/A,2019-06-03,Sim
+DDOG,Information Technology,Application Software,2025-07-09,N/A,2025-07-09,Sim
+DE,Industrials,Agricultural & Farm Machinery,1957-03-04,N/A,2015-01-01,Sim
+DECK,Consumer Discretionary,Footwear,2024-03-18,N/A,2024-03-18,Sim
+DELL,Information Technology,"Technology Hardware, Storage & Peripherals",2024-09-23,N/A,2024-09-23,Sim
+DFS,N/D,N/D,anterior a 2015-01-01,2025-05-19,2015-01-01,Nao
+DG,Consumer Staples,Consumer Staples Merchandise Retail,2012-12-03,N/A,2015-01-01,Sim
+DGX,Health Care,Health Care Services,2002-12-12,N/A,2015-01-01,Sim
+DHI,Consumer Discretionary,Homebuilding,2005-06-22,N/A,2015-01-01,Sim
+DHR,Health Care,Life Sciences Tools & Services,1998-11-18,N/A,2015-01-01,Sim
+DIS,Communication Services,Movies & Entertainment,1976-06-30,N/A,2015-01-01,Sim
+DISCA,N/D,N/D,anterior a 2015-01-01,2022-04-11,2015-01-01,Nao
+DISCK,N/D,N/D,anterior a 2015-01-01,2022-04-11,2015-01-01,Nao
+DISH,N/D,N/D,2017-03-13,2023-06-20,2017-03-13,Nao
+DLR,Real Estate,Data Center REITs,2016-05-18,N/A,2016-05-18,Sim
+DLTR,Consumer Staples,Consumer Staples Merchandise Retail,2011-12-19,N/A,2015-01-01,Sim
+DNB,N/D,N/D,anterior a 2015-01-01,2017-04-05,2015-01-01,Nao
+DNR,N/D,N/D,anterior a 2015-01-01,2015-03-23,2015-01-01,Nao
+DO,N/D,N/D,anterior a 2015-01-01,2016-09-30,2015-01-01,Nao
+DOC,Real Estate,Health Care REITs,2008-03-31,N/A,2015-01-01,Sim
+DOV,Industrials,Industrial Machinery & Supplies & Components,1985-10-31,N/A,2015-01-01,Sim
+DOW,Materials,Commodity Chemicals,2019-04-01,2017-09-01,2015-01-01,Sim
+DOW,Materials,Commodity Chemicals,2019-04-02,N/A,2019-04-02,Sim
+DPS,N/D,N/D,anterior a 2015-01-01,2018-07-02,2015-01-01,Nao
+DPZ,Consumer Discretionary,Restaurants,2020-05-12,N/A,2020-05-12,Sim
+DRE,N/D,N/D,2017-07-26,2022-10-03,2017-07-26,Nao
+DRI,Consumer Discretionary,Restaurants,1995-05-31,N/A,2015-01-01,Sim
+DTE,Utilities,Multi-Utilities,1957-03-04,N/A,2015-01-01,Sim
+DTV,N/D,N/D,anterior a 2015-01-01,2015-07-29,2015-01-01,Nao
+DUK,Utilities,Electric Utilities,1976-06-30,N/A,2015-01-01,Sim
+DVA,Health Care,Health Care Services,2008-07-31,N/A,2015-01-01,Sim
+DVN,Energy,Oil & Gas Exploration & Production,2000-08-30,N/A,2015-01-01,Sim
+DWDP,N/D,N/D,2017-09-01,2019-06-03,2017-09-01,Nao
+DXC,N/D,N/D,2017-04-04,2023-10-03,2017-04-04,Nao
+DXCM,Health Care,Health Care Equipment,2020-05-12,N/A,2020-05-12,Sim
+EA,Communication Services,Interactive Home Entertainment,2002-07-22,N/A,2015-01-01,Sim
+EBAY,Consumer Discretionary,Broadline Retail,2002-07-22,N/A,2015-01-01,Sim
+ECL,Materials,Specialty Chemicals,1989-01-31,N/A,2015-01-01,Sim
+ED,Utilities,Multi-Utilities,1957-03-04,N/A,2015-01-01,Sim
+EFX,Industrials,Research & Consulting Services,1997-06-19,N/A,2015-01-01,Sim
+EG,Financials,Reinsurance,2017-06-19,N/A,2015-01-01,Sim
+EIX,Utilities,Electric Utilities,1957-03-04,N/A,2015-01-01,Sim
+EL,Consumer Staples,Personal Care Products,2006-01-05,N/A,2015-01-01,Sim
+ELV,Health Care,Managed Health Care,2002-07-25,N/A,2015-01-01,Sim
+EMC,N/D,N/D,anterior a 2015-01-01,2016-09-08,2015-01-01,Nao
+EME,Industrials,Construction & Engineering,2025-09-22,N/A,2025-09-22,Sim
+EMN,N/D,N/D,anterior a 2015-01-01,2025-11-04,2015-01-01,Nao
+EMR,Industrials,Electrical Components & Equipment,1965-03-31,N/A,2015-01-01,Sim
+ENDP,N/D,N/D,2015-01-27,2017-03-02,2015-01-27,Nao
+ENPH,N/D,N/D,2021-01-07,2025-09-22,2021-01-07,Nao
+EOG,Energy,Oil & Gas Exploration & Production,2000-11-02,N/A,2015-01-01,Sim
+EPAM,N/D,N/D,2021-12-14,N/A,2021-12-14,Nao
+EQIX,Real Estate,Data Center REITs,2015-03-23,N/A,2015-03-23,Sim
+EQR,Real Estate,Multi-Family Residential REITs,2001-12-03,N/A,2015-01-01,Sim
+EQT,Energy,Oil & Gas Exploration & Production,2022-10-03,2018-11-13,2015-01-01,Sim
+EQT,Energy,Oil & Gas Exploration & Production,2022-10-03,N/A,2022-10-03,Sim
+ERIE,Financials,Insurance Brokers,2024-09-23,N/A,2024-09-23,Sim
+ES,Utilities,Electric Utilities,2009-07-24,N/A,2015-01-01,Sim
+ESRX,N/D,N/D,anterior a 2015-01-01,2018-12-24,2015-01-01,Nao
+ESS,Real Estate,Multi-Family Residential REITs,2014-04-02,N/A,2015-01-01,Sim
+ESV,N/D,N/D,anterior a 2015-01-01,2016-03-30,2015-01-01,Nao
+ETFC,N/D,N/D,anterior a 2015-01-01,2020-10-07,2015-01-01,Nao
+ETN,Industrials,Electrical Components & Equipment,1957-03-04,N/A,2015-01-01,Sim
+ETR,Utilities,Electric Utilities,1957-03-04,N/A,2015-01-01,Sim
+ETSY,N/D,N/D,2020-09-21,2024-09-23,2020-09-21,Nao
+EVHC,N/D,N/D,2016-12-02,2018-10-11,2016-12-02,Nao
+EVRG,Utilities,Electric Utilities,2018-06-05,N/A,2018-06-05,Sim
+EW,Health Care,Health Care Equipment,2011-04-01,N/A,2015-01-01,Sim
+EXC,Utilities,Electric Utilities,1957-03-04,N/A,2015-01-01,Sim
+EXE,Energy,Oil & Gas Exploration & Production,2025-03-24,N/A,2025-03-24,Sim
+EXPD,Industrials,Air Freight & Logistics,2007-10-10,N/A,2015-01-01,Sim
+EXPE,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2007-10-02,N/A,2015-01-01,Sim
+EXR,Real Estate,Self-Storage REITs,2016-01-19,N/A,2016-01-19,Sim
+F,Consumer Discretionary,Automobile Manufacturers,1957-03-04,N/A,2015-01-01,Sim
+FANG,Energy,Oil & Gas Exploration & Production,2018-12-03,N/A,2018-12-03,Sim
+FAST,Industrials,Trading Companies & Distributors,2008-09-15,N/A,2015-01-01,Sim
+FBHS,N/D,N/D,2016-06-22,2022-12-19,2016-06-22,Nao
+FCX,Materials,Copper,2011-07-01,N/A,2015-01-01,Sim
+FDO,N/D,N/D,anterior a 2015-01-01,2015-07-08,2015-01-01,Nao
+FDS,Financials,Financial Exchanges & Data,2021-12-20,N/A,2021-12-20,Sim
+FDX,Industrials,Air Freight & Logistics,1980-12-31,N/A,2015-01-01,Sim
+FE,Utilities,Electric Utilities,1997-11-28,N/A,2015-01-01,Sim
+FFIV,Information Technology,Communications Equipment,2010-12-20,N/A,2015-01-01,Sim
+FICO,Information Technology,Application Software,2023-03-20,N/A,2023-03-20,Sim
+FIS,Financials,Transaction & Payment Processing Services,2006-11-10,N/A,2015-01-01,Sim
+FISV,Financials,Transaction & Payment Processing Services,2001-04-02,N/A,2015-01-01,Sim
+FITB,Financials,Regional Banks,1996-03-29,N/A,2015-01-01,Sim
+FIX,Industrials,Construction & Engineering,2025-12-22,N/A,2025-12-22,Sim
+FL,N/D,N/D,2016-04-04,2019-08-09,2016-04-04,Nao
+FLIR,N/D,N/D,anterior a 2015-01-01,2021-05-14,2015-01-01,Nao
+FLR,N/D,N/D,anterior a 2015-01-01,2019-06-03,2015-01-01,Nao
+FLS,N/D,N/D,anterior a 2015-01-01,2021-03-22,2015-01-01,Nao
+FLT,N/D,N/D,2018-06-20,N/A,2018-06-20,Nao
+FMC,N/D,N/D,anterior a 2015-01-01,2025-03-24,2015-01-01,Nao
+FOSL,N/D,N/D,anterior a 2015-01-01,2016-01-05,2015-01-01,Nao
+FOX,Communication Services,Broadcasting,2015-09-18,2019-03-19,2015-09-18,Sim
+FOX,Communication Services,Broadcasting,2019-03-19,N/A,2019-03-19,Sim
+FOXA,Communication Services,Broadcasting,2019-03-19,2019-03-19,2015-01-01,Sim
+FOXA,Communication Services,Broadcasting,2019-03-19,N/A,2019-03-19,Sim
+FRC,N/D,N/D,2019-01-02,2023-05-04,2019-01-02,Nao
+FRT,Real Estate,Retail REITs,2016-02-01,N/A,2016-02-01,Sim
+FSLR,Information Technology,Semiconductors,2022-12-19,2017-03-20,2015-01-01,Sim
+FSLR,Information Technology,Semiconductors,2022-12-19,N/A,2022-12-19,Sim
+FTI,N/D,N/D,anterior a 2015-01-01,2021-02-12,2015-01-01,Nao
+FTNT,Information Technology,Systems Software,2018-10-11,N/A,2018-10-11,Sim
+FTR,N/D,N/D,anterior a 2015-01-01,2017-03-20,2015-01-01,Nao
+FTV,Industrials,Industrial Machinery & Supplies & Components,2016-07-05,N/A,2016-07-05,Sim
+GAS,N/D,N/D,anterior a 2015-01-01,2016-07-01,2015-01-01,Nao
+GD,Industrials,Aerospace & Defense,1957-03-04,N/A,2015-01-01,Sim
+GDDY,Information Technology,Internet Services & Infrastructure,2024-06-24,N/A,2024-06-24,Sim
+GE,Industrials,Aerospace & Defense,1957-03-04,N/A,2015-01-01,Sim
+GEHC,Health Care,Health Care Equipment,2023-01-04,N/A,2023-01-04,Sim
+GEN,Information Technology,Systems Software,2003-03-25,N/A,2015-01-01,Sim
+GEV,Industrials,Heavy Electrical Equipment,2024-04-02,N/A,2024-04-02,Sim
+GGP,N/D,N/D,anterior a 2015-01-01,2018-08-28,2015-01-01,Nao
+GILD,Health Care,Biotechnology,2004-07-01,N/A,2015-01-01,Sim
+GIS,Consumer Staples,Packaged Foods & Meats,1957-03-04,N/A,2015-01-01,Sim
+GL,Financials,Life & Health Insurance,1989-04-30,N/A,2015-01-01,Sim
+GLW,Information Technology,Electronic Components,1995-02-27,N/A,2015-01-01,Sim
+GM,Consumer Discretionary,Automobile Manufacturers,2013-06-06,N/A,2015-01-01,Sim
+GMCR,N/D,N/D,anterior a 2015-01-01,2016-03-07,2015-01-01,Nao
+GME,N/D,N/D,anterior a 2015-01-01,2016-04-25,2015-01-01,Nao
+GNRC,Industrials,Electrical Components & Equipment,2021-03-22,N/A,2021-03-22,Sim
+GNW,N/D,N/D,anterior a 2015-01-01,2015-11-18,2015-01-01,Nao
+GOOG,Communication Services,Interactive Media & Services,2014-04-03,N/A,2015-01-01,Sim
+GOOGL,Communication Services,Interactive Media & Services,2006-04-03,N/A,2015-01-01,Sim
+GPC,Consumer Discretionary,Distributors,1973-12-31,N/A,2015-01-01,Sim
+GPN,Financials,Transaction & Payment Processing Services,2016-04-25,N/A,2016-04-25,Sim
+GPS,N/D,N/D,anterior a 2015-01-01,2022-02-03,2015-01-01,Nao
+GRMN,Consumer Discretionary,Consumer Electronics,2012-12-12,N/A,2015-01-01,Sim
+GS,Financials,Investment Banking & Brokerage,2002-07-22,N/A,2015-01-01,Sim
+GT,N/D,N/D,anterior a 2015-01-01,2019-02-27,2015-01-01,Nao
+GWW,Industrials,Industrial Machinery & Supplies & Components,1981-06-30,N/A,2015-01-01,Sim
+HAL,Energy,Oil & Gas Equipment & Services,1957-03-04,N/A,2015-01-01,Sim
+HAR,N/D,N/D,anterior a 2015-01-01,2017-03-16,2015-01-01,Nao
+HAS,Consumer Discretionary,Leisure Products,1984-09-30,N/A,2015-01-01,Sim
+HBAN,Financials,Regional Banks,1997-08-28,N/A,2015-01-01,Sim
+HBI,N/D,N/D,2015-03-23,2021-12-20,2015-03-23,Nao
+HCA,Health Care,Health Care Facilities,2015-01-27,N/A,2015-01-27,Sim
+HCBK,N/D,N/D,anterior a 2015-01-01,2015-11-02,2015-01-01,Nao
+HD,Consumer Discretionary,Home Improvement Retail,1988-03-31,N/A,2015-01-01,Sim
+HES,N/D,N/D,anterior a 2015-01-01,2025-07-23,2015-01-01,Nao
+HFC,N/D,N/D,2018-06-18,2021-06-04,2018-06-18,Nao
+HIG,Financials,Property & Casualty Insurance,1957-03-04,N/A,2015-01-01,Sim
+HII,Industrials,Aerospace & Defense,2018-01-03,N/A,2018-01-03,Sim
+HLT,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2017-06-19,N/A,2017-06-19,Sim
+HOG,N/D,N/D,anterior a 2015-01-01,2020-06-22,2015-01-01,Nao
+HOLX,N/D,N/D,2016-03-30,2026-04-09,2016-03-30,Nao
+HON,Industrials,Industrial Conglomerates,1957-03-04,N/A,2015-01-01,Sim
+HOOD,Financials,Investment Banking & Brokerage,2025-09-22,N/A,2025-09-22,Sim
+HOT,N/D,N/D,anterior a 2015-01-01,2016-09-22,2015-01-01,Nao
+HP,N/D,N/D,anterior a 2015-01-01,2020-05-22,2015-01-01,Nao
+HPE,Information Technology,"Technology Hardware, Storage & Peripherals",2015-11-02,N/A,2015-11-02,Sim
+HPQ,Information Technology,"Technology Hardware, Storage & Peripherals",1974-12-31,N/A,2015-01-01,Sim
+HRB,N/D,N/D,anterior a 2015-01-01,2020-09-21,2015-01-01,Nao
+HRL,Consumer Staples,Packaged Foods & Meats,2009-03-04,N/A,2015-01-01,Sim
+HSIC,Health Care,Health Care Distributors,2015-03-18,N/A,2015-03-18,Sim
+HSP,N/D,N/D,anterior a 2015-01-01,2015-09-02,2015-01-01,Nao
+HST,Real Estate,Hotel & Resort REITs,2007-03-20,N/A,2015-01-01,Sim
+HSY,Consumer Staples,Packaged Foods & Meats,1957-03-04,N/A,2015-01-01,Sim
+HUBB,Industrials,Industrial Machinery & Supplies & Components,2023-10-18,N/A,2023-10-18,Sim
+HUM,Health Care,Managed Health Care,2012-12-10,N/A,2015-01-01,Sim
+HWM,Industrials,Aerospace & Defense,2020-04-01,N/A,2020-04-01,Sim
+IBKR,Financials,Investment Banking & Brokerage,2025-08-28,N/A,2025-08-28,Sim
+IBM,Information Technology,IT Consulting & Other Services,1957-03-04,N/A,2015-01-01,Sim
+ICE,Financials,Financial Exchanges & Data,2007-09-26,N/A,2015-01-01,Sim
+IDXX,Health Care,Health Care Equipment,2017-01-05,N/A,2017-01-05,Sim
+IEX,Industrials,Industrial Machinery & Supplies & Components,2019-08-09,N/A,2019-08-09,Sim
+IFF,Materials,Specialty Chemicals,1976-03-31,N/A,2015-01-01,Sim
+ILMN,N/D,N/D,2015-11-19,2024-06-24,2015-11-19,Nao
+INCY,Health Care,Biotechnology,2017-02-28,N/A,2017-02-28,Sim
+INFO,N/D,N/D,2017-06-02,2022-03-02,2017-06-02,Nao
+INTC,Information Technology,Semiconductors,1976-12-31,N/A,2015-01-01,Sim
+INTU,Information Technology,Application Software,2000-12-05,N/A,2015-01-01,Sim
+INVH,Real Estate,Single-Family Residential REITs,2022-09-19,N/A,2022-09-19,Sim
+IP,Materials,Paper & Plastic Packaging Products & Materials,1957-03-04,N/A,2015-01-01,Sim
+IPG,N/D,N/D,anterior a 2015-01-01,2025-11-28,2015-01-01,Nao
+IPGP,N/D,N/D,2018-03-07,2022-06-21,2018-03-07,Nao
+IQV,Health Care,Life Sciences Tools & Services,2017-08-29,N/A,2015-01-01,Sim
+IR,Industrials,Industrial Machinery & Supplies & Components,2020-03-02,N/A,2020-03-02,Sim
+IRM,Real Estate,Other Specialized REITs,2009-01-06,N/A,2015-01-01,Sim
+ISRG,Health Care,Health Care Equipment,2008-06-02,N/A,2015-01-01,Sim
+IT,Information Technology,IT Consulting & Other Services,2017-04-05,N/A,2017-04-05,Sim
+ITW,Industrials,Industrial Machinery & Supplies & Components,1986-02-28,N/A,2015-01-01,Sim
+IVZ,Financials,Asset Management & Custody Banks,2008-08-21,N/A,2015-01-01,Sim
+J,Industrials,Construction & Engineering,2007-10-26,N/A,2015-01-01,Sim
+JBHT,Industrials,Cargo Ground Transportation,2015-07-01,N/A,2015-07-01,Sim
+JBL,Information Technology,Electronic Manufacturing Services,2023-12-18,N/A,2023-12-18,Sim
+JCI,Industrials,Building Products,2010-08-27,N/A,2015-01-01,Sim
+JEF,N/D,N/D,anterior a 2015-01-01,2019-09-26,2015-01-01,Nao
+JKHY,Financials,Transaction & Payment Processing Services,2018-11-13,N/A,2018-11-13,Sim
+JNJ,Health Care,Pharmaceuticals,1973-06-30,N/A,2015-01-01,Sim
+JNPR,N/D,N/D,anterior a 2015-01-01,2025-07-09,2015-01-01,Nao
+JOY,N/D,N/D,anterior a 2015-01-01,2015-10-07,2015-01-01,Nao
+JPM,Financials,Diversified Banks,1975-06-30,N/A,2015-01-01,Sim
+JWN,N/D,N/D,anterior a 2015-01-01,2020-06-22,2015-01-01,Nao
+K,N/D,N/D,anterior a 2015-01-01,2025-12-11,2015-01-01,Nao
+KDP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,2022-06-21,N/A,2022-06-21,Sim
+KEY,Financials,Regional Banks,1994-03-01,N/A,2015-01-01,Sim
+KEYS,Information Technology,Electronic Equipment & Instruments,2018-11-06,N/A,2018-11-06,Sim
+KHC,Consumer Staples,Packaged Foods & Meats,2015-07-06,N/A,2015-07-06,Sim
+KIM,Real Estate,Retail REITs,2006-04-04,N/A,2015-01-01,Sim
+KKR,Financials,Asset Management & Custody Banks,2024-06-24,N/A,2024-06-24,Sim
+KLAC,Information Technology,Semiconductor Materials & Equipment,1997-09-30,N/A,2015-01-01,Sim
+KMB,Consumer Staples,Household Products,1957-03-04,N/A,2015-01-01,Sim
+KMI,Energy,Oil & Gas Storage & Transportation,2012-05-25,N/A,2015-01-01,Sim
+KMX,N/D,N/D,anterior a 2015-01-01,2025-10-31,2015-01-01,Nao
+KO,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1957-03-04,N/A,2015-01-01,Sim
+KR,Consumer Staples,Food Retail,1957-03-04,N/A,2015-01-01,Sim
+KRFT,N/D,N/D,anterior a 2015-01-01,2015-07-06,2015-01-01,Nao
+KSS,N/D,N/D,anterior a 2015-01-01,2020-09-21,2015-01-01,Nao
+KSU,N/D,N/D,anterior a 2015-01-01,2021-12-14,2015-01-01,Nao
+KVUE,Consumer Staples,Personal Care Products,2023-08-25,N/A,2023-08-25,Sim
+L,Financials,Multi-line Insurance,1995-05-31,N/A,2015-01-01,Sim
+LDOS,Industrials,Diversified Support Services,2019-08-09,N/A,2019-08-09,Sim
+LEG,N/D,N/D,anterior a 2015-01-01,2021-12-20,2015-01-01,Nao
+LEN,Consumer Discretionary,Homebuilding,2005-10-04,N/A,2015-01-01,Sim
+LH,Health Care,Health Care Services,2004-11-01,N/A,2015-01-01,Sim
+LHX,Industrials,Aerospace & Defense,2008-09-22,N/A,2015-01-01,Sim
+LII,Industrials,Building Products,2024-12-23,N/A,2024-12-23,Sim
+LIN,Materials,Industrial Gases,1992-07-01,N/A,2015-01-01,Sim
+LITE,Information Technology,Communications Equipment,2026-03-23,N/A,2026-03-23,Sim
+LKQ,N/D,N/D,2016-05-23,2025-12-22,2016-05-23,Nao
+LLL,N/D,N/D,anterior a 2015-01-01,2019-07-01,2015-01-01,Nao
+LLTC,N/D,N/D,anterior a 2015-01-01,2017-03-13,2015-01-01,Nao
+LLY,Health Care,Pharmaceuticals,1970-12-31,N/A,2015-01-01,Sim
+LM,N/D,N/D,anterior a 2015-01-01,2016-12-02,2015-01-01,Nao
+LMT,Industrials,Aerospace & Defense,1957-03-04,N/A,2015-01-01,Sim
+LNC,N/D,N/D,anterior a 2015-01-01,2023-09-18,2015-01-01,Nao
+LNT,Utilities,Electric Utilities,2016-07-01,N/A,2016-07-01,Sim
+LO,N/D,N/D,anterior a 2015-01-01,2015-06-11,2015-01-01,Nao
+LOW,Consumer Discretionary,Home Improvement Retail,1984-02-29,N/A,2015-01-01,Sim
+LRCX,Information Technology,Semiconductor Materials & Equipment,2012-06-29,N/A,2015-01-01,Sim
+LULU,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2023-10-18,N/A,2023-10-18,Sim
+LUMN,N/D,N/D,anterior a 2015-01-01,2023-03-20,2015-01-01,Nao
+LUV,Industrials,Passenger Airlines,1994-07-01,N/A,2015-01-01,Sim
+LVLT,N/D,N/D,anterior a 2015-01-01,2017-10-13,2015-01-01,Nao
+LVS,Consumer Discretionary,Casinos & Gaming,2019-10-03,N/A,2019-10-03,Sim
+LW,N/D,N/D,2018-12-03,2026-03-23,2018-12-03,Nao
+LYB,Materials,Specialty Chemicals,2012-09-05,N/A,2015-01-01,Sim
+LYV,Communication Services,Movies & Entertainment,2019-12-23,N/A,2019-12-23,Sim
+M,N/D,N/D,anterior a 2015-01-01,2020-04-06,2015-01-01,Nao
+MA,Financials,Transaction & Payment Processing Services,2008-07-18,N/A,2015-01-01,Sim
+MAA,Real Estate,Multi-Family Residential REITs,2016-12-02,N/A,2016-12-02,Sim
+MAC,N/D,N/D,anterior a 2015-01-01,2019-12-23,2015-01-01,Nao
+MAR,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1998-05-29,N/A,2015-01-01,Sim
+MAS,Industrials,Building Products,1981-06-30,N/A,2015-01-01,Sim
+MAT,N/D,N/D,anterior a 2015-01-01,2019-06-07,2015-01-01,Nao
+MBC,N/D,N/D,2022-12-15,2022-12-19,2022-12-15,Nao
+MCD,Consumer Discretionary,Restaurants,1970-06-30,N/A,2015-01-01,Sim
+MCHP,Information Technology,Semiconductors,2007-09-07,N/A,2015-01-01,Sim
+MCK,Health Care,Health Care Distributors,1999-01-13,N/A,2015-01-01,Sim
+MCO,Financials,Financial Exchanges & Data,1998-07-01,N/A,2015-01-01,Sim
+MDLZ,Consumer Staples,Packaged Foods & Meats,2012-10-02,N/A,2015-01-01,Sim
+MDT,Health Care,Health Care Equipment,1986-10-31,N/A,2015-01-01,Sim
+MET,Financials,Life & Health Insurance,2000-12-11,N/A,2015-01-01,Sim
+META,Communication Services,Interactive Media & Services,2013-12-23,N/A,2015-01-01,Sim
+MGM,Consumer Discretionary,Casinos & Gaming,2017-07-26,N/A,2017-07-26,Sim
+MHK,N/D,N/D,anterior a 2015-01-01,2025-12-22,2015-01-01,Nao
+MJN,N/D,N/D,anterior a 2015-01-01,2017-06-19,2015-01-01,Nao
+MKC,Consumer Staples,Packaged Foods & Meats,2003-03-20,N/A,2015-01-01,Sim
+MKTX,N/D,N/D,2019-07-01,2025-09-22,2019-07-01,Nao
+MLM,Materials,Construction Materials,2014-07-02,N/A,2015-01-01,Sim
+MMM,Industrials,Industrial Conglomerates,1957-03-04,N/A,2015-01-01,Sim
+MNK,N/D,N/D,anterior a 2015-01-01,2017-07-26,2015-01-01,Nao
+MNST,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,2012-06-28,N/A,2015-01-01,Sim
+MO,Consumer Staples,Tobacco,1957-03-04,N/A,2015-01-01,Sim
+MOH,N/D,N/D,2022-03-02,2026-03-23,2022-03-02,Nao
+MON,N/D,N/D,anterior a 2015-01-01,2018-06-07,2015-01-01,Nao
+MOS,Materials,Fertilizers & Agricultural Chemicals,2011-09-26,N/A,2015-01-01,Sim
+MPC,Energy,Oil & Gas Refining & Marketing,2011-07-01,N/A,2015-01-01,Sim
+MPWR,Information Technology,Semiconductors,2021-02-12,N/A,2021-02-12,Sim
+MRK,Health Care,Pharmaceuticals,1957-03-04,N/A,2015-01-01,Sim
+MRNA,Health Care,Biotechnology,2021-07-21,N/A,2021-07-21,Sim
+MRO,N/D,N/D,anterior a 2015-01-01,2024-11-26,2015-01-01,Nao
+MRSH,Financials,Insurance Brokers,1987-08-31,N/A,2015-01-01,Sim
+MS,Financials,Investment Banking & Brokerage,1993-07-29,N/A,2015-01-01,Sim
+MSCI,Financials,Financial Exchanges & Data,2018-04-04,N/A,2018-04-04,Sim
+MSFT,Information Technology,Systems Software,1994-06-01,N/A,2015-01-01,Sim
+MSI,Information Technology,Communications Equipment,1957-03-04,N/A,2015-01-01,Sim
+MTB,Financials,Regional Banks,2004-02-23,N/A,2015-01-01,Sim
+MTCH,N/D,N/D,2021-09-20,2026-03-23,2021-09-20,Nao
+MTD,Health Care,Life Sciences Tools & Services,2016-09-06,N/A,2016-09-06,Sim
+MU,Information Technology,Semiconductors,1994-09-27,N/A,2015-01-01,Sim
+MUR,N/D,N/D,anterior a 2015-01-01,2017-07-26,2015-01-01,Nao
+MXIM,N/D,N/D,2018-12-03,2021-08-30,2018-12-03,Nao
+NAVI,N/D,N/D,anterior a 2015-01-01,2018-06-05,2015-01-01,Nao
+NBL,N/D,N/D,anterior a 2015-01-01,2020-10-12,2015-01-01,Nao
+NBR,N/D,N/D,anterior a 2015-01-01,2015-03-23,2015-01-01,Nao
+NCLH,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2017-10-13,N/A,2017-10-13,Sim
+NDAQ,Financials,Financial Exchanges & Data,2008-10-22,N/A,2015-01-01,Sim
+NDSN,Industrials,Industrial Machinery & Supplies & Components,2022-02-15,N/A,2022-02-15,Sim
+NE,N/D,N/D,anterior a 2015-01-01,2015-07-20,2015-01-01,Nao
+NEE,Utilities,Multi-Utilities,1976-06-30,N/A,2015-01-01,Sim
+NEM,Materials,Gold,1969-06-30,N/A,2015-01-01,Sim
+NFLX,Communication Services,Movies & Entertainment,2010-12-20,N/A,2015-01-01,Sim
+NFX,N/D,N/D,anterior a 2015-01-01,2019-02-15,2015-01-01,Nao
+NI,Utilities,Multi-Utilities,2000-11-02,N/A,2015-01-01,Sim
+NKE,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1988-11-30,N/A,2015-01-01,Sim
+NKTR,N/D,N/D,2018-03-19,2019-10-03,2018-03-19,Nao
+NLSN,N/D,N/D,anterior a 2015-01-01,2022-10-12,2015-01-01,Nao
+NOC,Industrials,Aerospace & Defense,1957-03-04,N/A,2015-01-01,Sim
+NOV,N/D,N/D,anterior a 2015-01-01,2021-09-20,2015-01-01,Nao
+NOW,Information Technology,Systems Software,2019-11-21,N/A,2019-11-21,Sim
+NRG,Utilities,Independent Power Producers & Energy Traders,2010-01-29,N/A,2015-01-01,Sim
+NSC,Industrials,Rail Transportation,1957-03-04,N/A,2015-01-01,Sim
+NTAP,Information Technology,"Technology Hardware, Storage & Peripherals",1999-06-25,N/A,2015-01-01,Sim
+NTRS,Financials,Asset Management & Custody Banks,1998-01-30,N/A,2015-01-01,Sim
+NUE,Materials,Steel,1985-04-30,N/A,2015-01-01,Sim
+NVDA,Information Technology,Semiconductors,2001-11-30,N/A,2015-01-01,Sim
+NVR,Consumer Discretionary,Homebuilding,2019-09-26,N/A,2019-09-26,Sim
+NWL,N/D,N/D,anterior a 2015-01-01,2023-09-18,2015-01-01,Nao
+NWS,Communication Services,Publishing,2015-09-18,N/A,2015-09-18,Sim
+NWSA,Communication Services,Publishing,2013-08-01,N/A,2015-01-01,Sim
+NXPI,Information Technology,Semiconductors,2021-03-22,N/A,2021-03-22,Sim
+O,Real Estate,Retail REITs,2015-04-07,N/A,2015-04-07,Sim
+ODFL,Industrials,Cargo Ground Transportation,2019-12-09,N/A,2019-12-09,Sim
+OGN,N/D,N/D,2021-06-03,2023-10-18,2021-06-03,Nao
+OI,N/D,N/D,anterior a 2015-01-01,2016-12-02,2015-01-01,Nao
+OKE,Energy,Oil & Gas Storage & Transportation,2010-03-15,N/A,2015-01-01,Sim
+OMC,Communication Services,Advertising,1997-12-31,N/A,2015-01-01,Sim
+ON,Information Technology,Semiconductors,2022-06-21,N/A,2022-06-21,Sim
+ORCL,Information Technology,Application Software,1989-08-31,N/A,2015-01-01,Sim
+ORLY,Consumer Discretionary,Automotive Retail,2009-03-27,N/A,2015-01-01,Sim
+OTIS,Industrials,Industrial Machinery & Supplies & Components,2020-04-03,N/A,2020-04-03,Sim
+OXY,Energy,Oil & Gas Exploration & Production,1957-03-04,N/A,2015-01-01,Sim
+PANW,Information Technology,Systems Software,2023-06-20,N/A,2023-06-20,Sim
+PAYC,N/D,N/D,2020-01-28,2026-03-23,2020-01-28,Nao
+PAYX,Industrials,Human Resource & Employment Services,1998-10-01,N/A,2015-01-01,Sim
+PBCT,N/D,N/D,anterior a 2015-01-01,2022-04-04,2015-01-01,Nao
+PBI,N/D,N/D,anterior a 2015-01-01,2017-03-01,2015-01-01,Nao
+PCAR,Industrials,Construction Machinery & Heavy Transportation Equipment,1980-12-31,N/A,2015-01-01,Sim
+PCG,Utilities,Multi-Utilities,2022-10-03,2019-01-18,2015-01-01,Sim
+PCG,Utilities,Multi-Utilities,2022-10-03,N/A,2022-10-03,Sim
+PCL,N/D,N/D,anterior a 2015-01-01,2016-02-22,2015-01-01,Nao
+PCP,N/D,N/D,anterior a 2015-01-01,2016-02-01,2015-01-01,Nao
+PDCO,N/D,N/D,anterior a 2015-01-01,2018-03-19,2015-01-01,Nao
+PEG,Utilities,Electric Utilities,1957-03-04,N/A,2015-01-01,Sim
+PENN,N/D,N/D,2021-03-22,2022-09-19,2021-03-22,Nao
+PEP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1957-03-04,N/A,2015-01-01,Sim
+PETM,N/D,N/D,anterior a 2015-01-01,2015-03-12,2015-01-01,Nao
+PFE,Health Care,Pharmaceuticals,1957-03-04,N/A,2015-01-01,Sim
+PFG,Financials,Life & Health Insurance,2002-07-22,N/A,2015-01-01,Sim
+PG,Consumer Staples,Personal Care Products,1957-03-04,N/A,2015-01-01,Sim
+PGR,Financials,Property & Casualty Insurance,1997-08-04,N/A,2015-01-01,Sim
+PH,Industrials,Industrial Machinery & Supplies & Components,1985-11-30,N/A,2015-01-01,Sim
+PHM,Consumer Discretionary,Homebuilding,1984-04-30,N/A,2015-01-01,Sim
+PKG,Materials,Paper & Plastic Packaging Products & Materials,2017-07-26,N/A,2017-07-26,Sim
+PLD,Real Estate,Industrial REITs,2003-07-17,N/A,2015-01-01,Sim
+PLL,N/D,N/D,anterior a 2015-01-01,2015-08-28,2015-01-01,Nao
+PLTR,Information Technology,Application Software,2024-09-23,N/A,2024-09-23,Sim
+PM,Consumer Staples,Tobacco,2008-03-31,N/A,2015-01-01,Sim
+PNC,Financials,Diversified Banks,1988-04-30,N/A,2015-01-01,Sim
+PNR,Industrials,Industrial Machinery & Supplies & Components,2012-10-01,N/A,2015-01-01,Sim
+PNW,Utilities,Multi-Utilities,1999-10-04,N/A,2015-01-01,Sim
+PODD,Health Care,Health Care Equipment,2023-03-15,N/A,2023-03-15,Sim
+POM,N/D,N/D,anterior a 2015-01-01,2016-03-30,2015-01-01,Nao
+POOL,Consumer Discretionary,Distributors,2020-10-07,N/A,2020-10-07,Sim
+PPG,Materials,Specialty Chemicals,1957-03-04,N/A,2015-01-01,Sim
+PPL,Utilities,Electric Utilities,2001-10-01,N/A,2015-01-01,Sim
+PRGO,N/D,N/D,anterior a 2015-01-01,2021-09-20,2015-01-01,Nao
+PRU,Financials,Life & Health Insurance,2002-07-22,N/A,2015-01-01,Sim
+PSA,Real Estate,Self-Storage REITs,2005-08-19,N/A,2015-01-01,Sim
+PSKY,Communication Services,Movies & Entertainment,1994-09-30,N/A,2015-01-01,Sim
+PSX,Energy,Oil & Gas Refining & Marketing,2012-05-01,N/A,2015-01-01,Sim
+PTC,Information Technology,Application Software,2021-04-20,N/A,2021-04-20,Sim
+PVH,N/D,N/D,anterior a 2015-01-01,2022-09-19,2015-01-01,Nao
+PWR,Industrials,Construction & Engineering,2009-07-01,N/A,2015-01-01,Sim
+PXD,N/D,N/D,anterior a 2015-01-01,2024-05-08,2015-01-01,Nao
+PYPL,Financials,Transaction & Payment Processing Services,2015-07-20,N/A,2015-07-20,Sim
+Q,Information Technology,Semiconductor Materials & Equipment,2017-08-29,N/A,2017-08-29,Sim
+QCOM,Information Technology,Semiconductors,1999-07-22,N/A,2015-01-01,Sim
+QEP,N/D,N/D,anterior a 2015-01-01,2015-07-01,2015-01-01,Nao
+QRVO,N/D,N/D,2015-06-11,2024-12-23,2015-06-11,Nao
+R,N/D,N/D,anterior a 2015-01-01,2017-06-19,2015-01-01,Nao
+RAI,N/D,N/D,anterior a 2015-01-01,2017-07-26,2015-01-01,Nao
+RCL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2014-12-05,N/A,2015-01-01,Sim
+RE,N/D,N/D,2017-06-19,N/A,2017-06-19,Nao
+REG,Real Estate,Retail REITs,2017-03-02,N/A,2017-03-02,Sim
+REGN,Health Care,Biotechnology,2013-05-01,N/A,2015-01-01,Sim
+RF,Financials,Regional Banks,1998-08-28,N/A,2015-01-01,Sim
+RHI,N/D,N/D,anterior a 2015-01-01,2024-06-24,2015-01-01,Nao
+RHT,N/D,N/D,anterior a 2015-01-01,2019-07-15,2015-01-01,Nao
+RIG,N/D,N/D,anterior a 2015-01-01,2017-07-26,2015-01-01,Nao
+RJF,Financials,Investment Banking & Brokerage,2017-03-20,N/A,2017-03-20,Sim
+RL,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2007-02-02,N/A,2015-01-01,Sim
+RMD,Health Care,Health Care Equipment,2017-07-26,N/A,2017-07-26,Sim
+ROK,Industrials,Electrical Components & Equipment,2000-03-12,N/A,2015-01-01,Sim
+ROL,Industrials,Environmental & Facilities Services,2018-10-01,N/A,2018-10-01,Sim
+ROP,Information Technology,Electronic Equipment & Instruments,2009-12-23,N/A,2015-01-01,Sim
+ROST,Consumer Discretionary,Apparel Retail,2009-12-21,N/A,2015-01-01,Sim
+RRC,N/D,N/D,anterior a 2015-01-01,2018-06-18,2015-01-01,Nao
+RSG,Industrials,Environmental & Facilities Services,2008-12-05,N/A,2015-01-01,Sim
+RTN,N/D,N/D,anterior a 2015-01-01,2020-04-06,2015-01-01,Nao
+RTX,Industrials,Aerospace & Defense,1957-03-04,N/A,2015-01-01,Sim
+RVTY,Health Care,Health Care Equipment,1985-05-31,N/A,2015-01-01,Sim
+SATS,Communication Services,Wireless Telecommunication Services,2026-03-23,N/A,2026-03-23,Sim
+SBAC,Real Estate,Telecom Tower REITs,2017-09-01,N/A,2017-09-01,Sim
+SBNY,N/D,N/D,2021-12-20,2023-03-15,2021-12-20,Nao
+SBUX,Consumer Discretionary,Restaurants,2000-06-07,N/A,2015-01-01,Sim
+SCG,N/D,N/D,anterior a 2015-01-01,2019-01-02,2015-01-01,Nao
+SCHW,Financials,Investment Banking & Brokerage,1997-06-02,N/A,2015-01-01,Sim
+SE,N/D,N/D,anterior a 2015-01-01,2017-02-28,2015-01-01,Nao
+SEDG,N/D,N/D,2021-12-20,2023-12-18,2021-12-20,Nao
+SEE,N/D,N/D,anterior a 2015-01-01,2023-12-18,2015-01-01,Nao
+SHW,Materials,Specialty Chemicals,1964-06-30,N/A,2015-01-01,Sim
+SIAL,N/D,N/D,anterior a 2015-01-01,2015-11-19,2015-01-01,Nao
+SIG,N/D,N/D,2015-07-29,2018-03-19,2015-07-29,Nao
+SIVB,N/D,N/D,2018-03-19,2023-03-15,2018-03-19,Nao
+SJM,Consumer Staples,Packaged Foods & Meats,2008-11-06,N/A,2015-01-01,Sim
+SLB,Energy,Oil & Gas Equipment & Services,1957-03-04,N/A,2015-01-01,Sim
+SLG,N/D,N/D,2015-03-23,2021-03-22,2015-03-23,Nao
+SMCI,Information Technology,"Technology Hardware, Storage & Peripherals",2024-03-18,N/A,2024-03-18,Sim
+SNA,Industrials,Industrial Machinery & Supplies & Components,1982-09-30,N/A,2015-01-01,Sim
+SNDK,Information Technology,"Technology Hardware, Storage & Peripherals",2025-11-28,2016-05-13,2015-01-01,Sim
+SNDK,Information Technology,"Technology Hardware, Storage & Peripherals",2025-11-28,N/A,2025-11-28,Sim
+SNI,N/D,N/D,anterior a 2015-01-01,2018-03-07,2015-01-01,Nao
+SNPS,Information Technology,Application Software,2017-03-16,N/A,2017-03-16,Sim
+SO,Utilities,Electric Utilities,1957-03-04,N/A,2015-01-01,Sim
+SOLS,N/D,N/D,2025-10-30,2025-12-22,2025-10-30,Nao
+SOLV,Health Care,Health Care Technology,2024-04-01,N/A,2024-04-01,Sim
+SPG,Real Estate,Retail REITs,2002-06-26,N/A,2015-01-01,Sim
+SPGI,Financials,Financial Exchanges & Data,1957-03-04,N/A,2015-01-01,Sim
+SPLS,N/D,N/D,anterior a 2015-01-01,2017-09-18,2015-01-01,Nao
+SRCL,N/D,N/D,anterior a 2015-01-01,2018-12-03,2015-01-01,Nao
+SRE,Utilities,Multi-Utilities,2017-03-17,N/A,2015-01-01,Sim
+STE,Health Care,Health Care Equipment,2019-12-23,N/A,2019-12-23,Sim
+STI,N/D,N/D,anterior a 2015-01-01,2019-12-09,2015-01-01,Nao
+STJ,N/D,N/D,anterior a 2015-01-01,2017-01-05,2015-01-01,Nao
+STLD,Materials,Steel,2022-12-22,N/A,2022-12-22,Sim
+STT,Financials,Asset Management & Custody Banks,2003-03-14,N/A,2015-01-01,Sim
+STX,Information Technology,"Technology Hardware, Storage & Peripherals",2012-07-02,N/A,2015-01-01,Sim
+STZ,Consumer Staples,Distillers & Vintners,2005-07-01,N/A,2015-01-01,Sim
+SW,Materials,Paper & Plastic Packaging Products & Materials,2024-07-08,N/A,2015-01-01,Sim
+SWK,Industrials,Industrial Machinery & Supplies & Components,1982-09-30,N/A,2015-01-01,Sim
+SWKS,Information Technology,Semiconductors,2015-03-12,N/A,2015-03-12,Sim
+SWN,N/D,N/D,anterior a 2015-01-01,2017-04-04,2015-01-01,Nao
+SWY,N/D,N/D,anterior a 2015-01-01,2015-01-27,2015-01-01,Nao
+SYF,Financials,Consumer Finance,2015-11-18,N/A,2015-11-18,Sim
+SYK,Health Care,Health Care Equipment,2000-12-12,N/A,2015-01-01,Sim
+SYY,Consumer Staples,Food Distributors,1986-12-31,N/A,2015-01-01,Sim
+T,Communication Services,Integrated Telecommunication Services,1983-11-30,N/A,2015-01-01,Sim
+TAP,Consumer Staples,Brewers,1976-06-30,N/A,2015-01-01,Sim
+TDC,N/D,N/D,anterior a 2015-01-01,2017-06-19,2015-01-01,Nao
+TDG,Industrials,Aerospace & Defense,2016-06-03,N/A,2016-06-03,Sim
+TDY,Information Technology,Electronic Equipment & Instruments,2020-06-22,N/A,2020-06-22,Sim
+TE,N/D,N/D,anterior a 2015-01-01,2016-07-01,2015-01-01,Nao
+TECH,Health Care,Life Sciences Tools & Services,2021-08-30,N/A,2021-08-30,Sim
+TEG,N/D,N/D,anterior a 2015-01-01,2015-07-01,2015-01-01,Nao
+TEL,Information Technology,Electronic Manufacturing Services,2011-10-17,N/A,2015-01-01,Sim
+TER,Information Technology,Semiconductor Materials & Equipment,2020-09-21,N/A,2020-09-21,Sim
+TFC,Financials,Diversified Banks,1997-12-04,N/A,2015-01-01,Sim
+TFX,N/D,N/D,2019-01-18,2025-03-24,2019-01-18,Nao
+TGNA,N/D,N/D,anterior a 2015-01-01,2017-06-02,2015-01-01,Nao
+TGT,Consumer Staples,Consumer Staples Merchandise Retail,1976-12-31,N/A,2015-01-01,Sim
+THC,N/D,N/D,anterior a 2015-01-01,2016-04-18,2015-01-01,Nao
+TIF,N/D,N/D,anterior a 2015-01-01,2021-01-07,2015-01-01,Nao
+TJX,Consumer Discretionary,Apparel Retail,1985-09-30,N/A,2015-01-01,Sim
+TKO,Communication Services,Movies & Entertainment,2025-03-24,N/A,2025-03-24,Sim
+TMO,Health Care,Life Sciences Tools & Services,2004-08-03,N/A,2015-01-01,Sim
+TMUS,Communication Services,Wireless Telecommunication Services,2019-07-15,N/A,2019-07-15,Sim
+TPL,Energy,Oil & Gas Exploration & Production,2024-11-26,N/A,2024-11-26,Sim
+TPR,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2004-09-01,N/A,2015-01-01,Sim
+TRGP,Energy,Oil & Gas Storage & Transportation,2022-10-12,N/A,2022-10-12,Sim
+TRIP,N/D,N/D,anterior a 2015-01-01,2019-12-23,2015-01-01,Nao
+TRMB,Information Technology,Application Software,2021-01-21,N/A,2021-01-21,Sim
+TROW,Financials,Asset Management & Custody Banks,2019-07-29,N/A,2015-01-01,Sim
+TRV,Financials,Property & Casualty Insurance,2002-08-21,N/A,2015-01-01,Sim
+TSCO,Consumer Discretionary,Other Specialty Retail,2014-01-24,N/A,2015-01-01,Sim
+TSLA,Consumer Discretionary,Automobile Manufacturers,2020-12-21,N/A,2020-12-21,Sim
+TSN,Consumer Staples,Packaged Foods & Meats,2005-08-10,N/A,2015-01-01,Sim
+TSS,N/D,N/D,anterior a 2015-01-01,2019-09-23,2015-01-01,Nao
+TT,Industrials,Building Products,2010-11-17,N/A,2015-01-01,Sim
+TTD,Communication Services,Advertising,2025-07-18,N/A,2025-07-18,Sim
+TTWO,Communication Services,Interactive Home Entertainment,2018-03-19,N/A,2018-03-19,Sim
+TWC,N/D,N/D,anterior a 2015-01-01,2016-05-18,2015-01-01,Nao
+TWTR,N/D,N/D,2018-06-07,2022-11-01,2018-06-07,Nao
+TWX,N/D,N/D,anterior a 2015-01-01,2018-06-20,2015-01-01,Nao
+TXN,Information Technology,Semiconductors,2001-03-12,N/A,2015-01-01,Sim
+TXT,Industrials,Aerospace & Defense,1978-12-31,N/A,2015-01-01,Sim
+TYC,N/D,N/D,anterior a 2015-01-01,2016-09-06,2015-01-01,Nao
+TYL,Information Technology,Application Software,2020-06-22,N/A,2020-06-22,Sim
+UA,N/D,N/D,2016-04-08,2022-06-21,2016-04-08,Nao
+UAA,N/D,N/D,anterior a 2015-01-01,2022-06-21,2015-01-01,Nao
+UAL,Industrials,Passenger Airlines,2015-09-02,N/A,2015-09-02,Sim
+UBER,Industrials,Passenger Ground Transportation,2023-12-18,N/A,2023-12-18,Sim
+UDR,Real Estate,Multi-Family Residential REITs,2016-03-07,N/A,2016-03-07,Sim
+UHS,Health Care,Health Care Facilities,2014-09-20,N/A,2015-01-01,Sim
+ULTA,Consumer Discretionary,Other Specialty Retail,2016-04-18,N/A,2016-04-18,Sim
+UNH,Health Care,Managed Health Care,1994-07-01,N/A,2015-01-01,Sim
+UNM,N/D,N/D,anterior a 2015-01-01,2021-09-20,2015-01-01,Nao
+UNP,Industrials,Rail Transportation,1957-03-04,N/A,2015-01-01,Sim
+UPS,Industrials,Air Freight & Logistics,2002-07-22,N/A,2015-01-01,Sim
+URBN,N/D,N/D,anterior a 2015-01-01,2017-03-20,2015-01-01,Nao
+URI,Industrials,Trading Companies & Distributors,2014-09-20,N/A,2015-01-01,Sim
+USB,Financials,Diversified Banks,1999-11-01,N/A,2015-01-01,Sim
+V,Financials,Transaction & Payment Processing Services,2009-12-21,N/A,2015-01-01,Sim
+VAR,N/D,N/D,anterior a 2015-01-01,2021-04-20,2015-01-01,Nao
+VEEV,Health Care,Health Care Technology,2026-05-07,N/A,2026-05-07,Sim
+VFC,N/D,N/D,anterior a 2015-01-01,2024-04-03,2015-01-01,Nao
+VIAB,N/D,N/D,anterior a 2015-01-01,2019-12-05,2015-01-01,Nao
+VICI,Real Estate,Hotel & Resort REITs,2022-06-08,N/A,2022-06-08,Sim
+VLO,Energy,Oil & Gas Refining & Marketing,2002-12-20,N/A,2015-01-01,Sim
+VLTO,Industrials,Environmental & Facilities Services,2023-10-02,N/A,2023-10-02,Sim
+VMC,Materials,Construction Materials,1999-06-30,N/A,2015-01-01,Sim
+VNO,N/D,N/D,anterior a 2015-01-01,2023-01-05,2015-01-01,Nao
+VNT,N/D,N/D,2020-10-09,2021-03-22,2020-10-09,Nao
+VRSK,Industrials,Research & Consulting Services,2015-10-07,N/A,2015-10-07,Sim
+VRSN,Information Technology,Internet Services & Infrastructure,2006-02-01,N/A,2015-01-01,Sim
+VRT,Industrials,Electrical Components & Equipment,2026-03-23,N/A,2026-03-23,Sim
+VRTX,Health Care,Biotechnology,2013-09-23,N/A,2015-01-01,Sim
+VST,Utilities,Electric Utilities,2024-05-08,N/A,2024-05-08,Sim
+VTR,Real Estate,Health Care REITs,2009-03-04,N/A,2015-01-01,Sim
+VTRS,Health Care,Pharmaceuticals,2004-04-23,N/A,2015-01-01,Sim
+VZ,Communication Services,Integrated Telecommunication Services,1983-11-30,N/A,2015-01-01,Sim
+WAB,Industrials,Construction Machinery & Heavy Transportation Equipment,2019-02-27,N/A,2019-02-27,Sim
+WAT,Health Care,Life Sciences Tools & Services,2002-01-02,N/A,2015-01-01,Sim
+WBA,N/D,N/D,anterior a 2015-01-01,2025-08-28,2015-01-01,Nao
+WBD,Communication Services,Broadcasting,2022-04-11,N/A,2022-04-11,Sim
+WCG,N/D,N/D,2018-09-14,2020-01-28,2018-09-14,Nao
+WDAY,Information Technology,Application Software,2024-12-23,N/A,2024-12-23,Sim
+WDC,Information Technology,"Technology Hardware, Storage & Peripherals",2009-07-01,N/A,2015-01-01,Sim
+WEC,Utilities,Electric Utilities,2008-10-31,N/A,2015-01-01,Sim
+WELL,Real Estate,Health Care REITs,2009-01-30,N/A,2015-01-01,Sim
+WFC,Financials,Diversified Banks,1976-06-30,N/A,2015-01-01,Sim
+WFM,N/D,N/D,anterior a 2015-01-01,2017-08-29,2015-01-01,Nao
+WHR,N/D,N/D,anterior a 2015-01-01,2024-03-18,2015-01-01,Nao
+WIN,N/D,N/D,anterior a 2015-01-01,2015-04-07,2015-01-01,Nao
+WLTW,N/D,N/D,2016-01-05,N/A,2016-01-05,Nao
+WM,Industrials,Environmental & Facilities Services,1998-08-31,N/A,2015-01-01,Sim
+WMB,Energy,Oil & Gas Storage & Transportation,1975-03-31,N/A,2015-01-01,Sim
+WMT,Consumer Staples,Consumer Staples Merchandise Retail,1982-08-31,N/A,2015-01-01,Sim
+WRB,Financials,Property & Casualty Insurance,2019-12-05,N/A,2019-12-05,Sim
+WSM,Consumer Discretionary,Homefurnishing Retail,2025-03-24,N/A,2025-03-24,Sim
+WST,Health Care,Health Care Supplies,2020-05-22,N/A,2020-05-22,Sim
+WTW,Financials,Insurance Brokers,2016-01-05,N/A,2015-01-01,Sim
+WU,N/D,N/D,anterior a 2015-01-01,2021-12-20,2015-01-01,Nao
+WY,Real Estate,Timber REITs,1979-10-01,N/A,2015-01-01,Sim
+WYN,N/D,N/D,anterior a 2015-01-01,2018-05-31,2015-01-01,Nao
+WYNN,Consumer Discretionary,Casinos & Gaming,2008-11-14,N/A,2015-01-01,Sim
+XEC,N/D,N/D,anterior a 2015-01-01,2020-03-02,2015-01-01,Nao
+XEL,Utilities,Multi-Utilities,1957-03-04,N/A,2015-01-01,Sim
+XL,N/D,N/D,anterior a 2015-01-01,2018-09-14,2015-01-01,Nao
+XLNX,N/D,N/D,anterior a 2015-01-01,2022-02-15,2015-01-01,Nao
+XOM,Energy,Integrated Oil & Gas,1957-03-04,N/A,2015-01-01,Sim
+XRAY,N/D,N/D,anterior a 2015-01-01,2024-04-03,2015-01-01,Nao
+XRX,N/D,N/D,anterior a 2015-01-01,2021-03-22,2015-01-01,Nao
+XYL,Industrials,Industrial Machinery & Supplies & Components,2011-11-01,N/A,2015-01-01,Sim
+XYZ,Financials,Transaction & Payment Processing Services,2025-07-23,N/A,2025-07-23,Sim
+YHOO,N/D,N/D,anterior a 2015-01-01,2017-06-19,2015-01-01,Nao
+YUM,Consumer Discretionary,Restaurants,1997-10-06,N/A,2015-01-01,Sim
+ZBH,Health Care,Health Care Equipment,2001-08-07,N/A,2015-01-01,Sim
+ZBRA,Information Technology,Electronic Equipment & Instruments,2019-12-23,N/A,2019-12-23,Sim
+ZION,N/D,N/D,anterior a 2015-01-01,2024-03-18,2015-01-01,Nao
+ZTS,Health Care,Pharmaceuticals,2013-06-21,N/A,2015-01-01,Sim

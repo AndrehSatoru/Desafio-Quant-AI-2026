@@ -4,91 +4,97 @@ Etapa 1 - Definicao do Universo de Ativos (Desafio Quant AI 2026)
 
 Objetivo
 --------
-Construir o universo inicial de acoes do S&P 500 e gerar o arquivo
-`universo.csv` com as colunas:
-    - Ticker
-    - Setor          (GICS Sector)
-    - Subsetor       (GICS Sub-Industry)
-    - Data de entrada no indice
-    - Data de saida  (preenchida apenas para constituintes que sairam/foram
-                      deslistados; "N/A" para os atuais)
+Construir um universo *point-in-time* (variavel no tempo) das acoes do
+S&P 500 para a janela de analise, incluindo os ativos que SAIRAM/foram
+deslistados durante o periodo. Isso elimina o vies de sobrevivencia: o
+backtest com janela movel (Etapas 6-8) decide a elegibilidade de cada
+ativo em cada data, e nao um filtro estatico "ter X anos de historico ate
+hoje".
 
-Criterios de selecao aplicados
-------------------------------
-1. Excluir ADRs.
-2. Excluir ativos sem historico minimo de 10 anos de precos (universo de 10 anos).
-3. Excluir empresas com liquidez insuficiente (volume financeiro diario medio).
+Por que mudou em relacao a versao anterior
+------------------------------------------
+A versao antiga partia da composicao ATUAL do S&P 500 e exigia >= 10 anos
+de historico de precos. Isso embutia vies de sobrevivencia (so entravam
+empresas que duraram 10 anos e que ainda estao no indice) e jogava fora
+ativos negociaveis na epoca (ex.: IPO em 2019, com 1 ano de dados em 2020
+ja seria operavel na janela movel). Num desenho point-in-time com janela
+movel de estimacao, basta que o ativo:
+    (a) fosse constituinte do S&P 500 na data t, e
+    (b) tivesse >= 1 janela de estimacao de historico antes de t.
+A condicao (a) e resolvida aqui (Etapa 1). A condicao (b) e a liquidez sao
+checagens point-in-time aplicadas na coleta/backtest (Etapas 2 e 8), NAO
+um filtro de admissao no universo.
 
-Fontes de dados
----------------
-- Composicao atual do S&P 500: Wikipedia ("List of S&P 500 companies"),
-  que traz Ticker, Setor (GICS Sector), Subsetor (GICS Sub-Industry) e a
-  data de entrada no indice ("Date added").
-- Mudancas recentes (entradas/saidas): segunda tabela da mesma pagina, usada
-  para documentar o tratamento de vies de sobrevivencia.
-- Historico de precos/volume: Yahoo Finance via `yfinance`, usado para checar
-  o historico minimo de 5 anos e a liquidez.
+Metodo de reconstrucao
+----------------------
+1. Baixa a composicao ATUAL (Wikipedia, tabela 1) e a tabela de MUDANCAS
+   historicas (tabela 2: "Added"/"Removed" por data).
+2. Rebobina as mudancas a partir do conjunto atual para obter a composicao
+   exata em ANALYSIS_START.
+3. Avanca cronologicamente pelas mudancas dentro da janela, abrindo e
+   fechando intervalos de pertencimento por ticker.
 
 Saidas geradas
 --------------
-- universo.csv                  -> deliverable da Etapa 1 (ativos aprovados)
-- data/universo_diagnostico.csv -> todos os candidatos com metricas e motivo
-- data/universo_excluidos.csv   -> apenas os excluidos, com o motivo
+- universo.csv                  -> deliverable: 1 linha por intervalo de
+                                   pertencimento (Ticker, Setor, Subsetor,
+                                   Data de entrada, Data de saida, flag atual)
+- data/universo_intervalos.csv  -> mesmo conteudo, com metadados extras
 - data/sp500_wikipedia_raw.csv  -> snapshot bruto da composicao (proveniencia)
 - data/sp500_mudancas_raw.csv   -> mudancas historicas (entradas/saidas)
-- NOTAS_ETAPA1.md               -> nota metodologica e tratamento do vies
+- NOTAS_ETAPA1.md               -> nota metodologica
 """
 
 from __future__ import annotations
 
 import io
-import sys
-import time
 from pathlib import Path
 
 import pandas as pd
 import requests
-import yfinance as yf
 
 # --------------------------------------------------------------------------- #
 # Parametros configuraveis
 # --------------------------------------------------------------------------- #
 WIKI_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-HIST_START = "2014-01-01"          # margem para checar 10 anos de historico
-MIN_YEARS = 10.0                   # historico minimo exigido (anos) - universo de 10 anos
-MIN_TRADING_DAYS = 10 * 250        # ~10 anos de pregoes (checagem secundaria)
-MIN_ADV_USD = 5_000_000.0          # liquidez minima: volume financeiro diario medio (USD)
-DOWNLOAD_CHUNK = 100               # tickers por lote no download do yfinance
+ANALYSIS_START = pd.Timestamp("2015-01-01")   # inicio da janela de analise
+ANALYSIS_END = pd.Timestamp("2026-05-31")     # fim da janela de analise
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 DATA_DIR.mkdir(exist_ok=True)
 
-# ADRs conhecidos (salvaguarda). O S&P 500 exige domicilio nos EUA, entao na
-# pratica ADRs nao integram o indice; a lista fica como rede de seguranca e
-# pode ser ampliada se a fonte mudar.
-KNOWN_ADRS: set[str] = set()
+# Datas de checagem da contagem de membros (sanity check: deve ficar ~500).
+CHECK_DATES = [ANALYSIS_START, pd.Timestamp("2020-06-30"), ANALYSIS_END]
 
 
 def log(msg: str) -> None:
     print(msg, flush=True)
 
 
+def clean_ticker(value) -> str:
+    """Normaliza um ticker; retorna '' para celulas vazias/NaN."""
+    if value is None or (isinstance(value, float) and pd.isna(value)):
+        return ""
+    t = str(value).strip().upper()
+    if t in {"", "NAN", "NONE", "—", "-"}:
+        return ""
+    return t
+
+
 # --------------------------------------------------------------------------- #
-# 1. Baixar composicao do S&P 500 (Wikipedia)
+# 1. Baixar composicao atual + mudancas historicas (Wikipedia)
 # --------------------------------------------------------------------------- #
-def fetch_sp500_composition() -> tuple[pd.DataFrame, pd.DataFrame]:
+def fetch_sp500_tables() -> tuple[pd.DataFrame, pd.DataFrame]:
     """Retorna (composicao_atual, mudancas_historicas)."""
     headers = {"User-Agent": "Mozilla/5.0 (Quant-AI-2026 universe builder)"}
     resp = requests.get(WIKI_URL, headers=headers, timeout=60)
     resp.raise_for_status()
     tables = pd.read_html(io.StringIO(resp.text))
 
-    # A 1a tabela e a composicao atual; a 2a sao as mudancas (added/removed).
     constituents = tables[0].copy()
     changes = tables[1].copy() if len(tables) > 1 else pd.DataFrame()
 
-    # Normaliza nomes de coluna da composicao atual.
     rename = {
         "Symbol": "Ticker",
         "Security": "Empresa",
@@ -98,247 +104,228 @@ def fetch_sp500_composition() -> tuple[pd.DataFrame, pd.DataFrame]:
     }
     constituents = constituents.rename(columns=rename)
     keep = ["Ticker", "Empresa", "Setor", "Subsetor", "Data de entrada no indice"]
-    keep = [c for c in keep if c in constituents.columns]
-    constituents = constituents[keep].copy()
-
-    # Limpeza basica.
-    constituents["Ticker"] = (
-        constituents["Ticker"].astype(str).str.strip().str.upper()
+    constituents = constituents[[c for c in keep if c in constituents.columns]].copy()
+    constituents["Ticker"] = constituents["Ticker"].map(clean_ticker)
+    constituents = (
+        constituents[constituents["Ticker"] != ""]
+        .drop_duplicates(subset="Ticker")
+        .reset_index(drop=True)
     )
-    constituents = constituents.drop_duplicates(subset="Ticker").reset_index(drop=True)
-
     return constituents, changes
 
 
-def to_yf_symbol(ticker: str) -> str:
-    """Wikipedia usa 'BRK.B'; o Yahoo Finance usa 'BRK-B'."""
-    return ticker.replace(".", "-").strip().upper()
+def parse_changes(changes_raw: pd.DataFrame) -> pd.DataFrame:
+    """Normaliza a tabela de mudancas para colunas: date, add, remove, reason."""
+    if changes_raw.empty:
+        return pd.DataFrame(columns=["date", "add", "remove", "reason"])
+
+    df = changes_raw.copy()
+    # A tabela vem com cabecalho de 2 niveis (Added->Ticker/Security, etc.).
+    # Selecionamos por posicao: 0=Date, 1=Added Ticker, 3=Removed Ticker, 5=Reason.
+    ncols = df.shape[1]
+    df.columns = list(range(ncols))
+    out = pd.DataFrame()
+    out["date"] = pd.to_datetime(df[0].astype(str), errors="coerce")
+    out["add"] = df[1].map(clean_ticker) if ncols > 1 else ""
+    out["remove"] = df[3].map(clean_ticker) if ncols > 3 else ""
+    out["reason"] = df[5].astype(str) if ncols > 5 else ""
+    out = out.dropna(subset=["date"]).reset_index(drop=True)
+    return out
 
 
 # --------------------------------------------------------------------------- #
-# 2. Baixar historico de precos/volume e calcular metricas
+# 2. Reconstrucao point-in-time do pertencimento ao indice
 # --------------------------------------------------------------------------- #
-def download_prices(yf_symbols: list[str]) -> pd.DataFrame:
-    """Baixa Close (ajustado) e Volume; retorna painel concatenado por ticker."""
-    frames: list[pd.DataFrame] = []
-    for i in range(0, len(yf_symbols), DOWNLOAD_CHUNK):
-        chunk = yf_symbols[i : i + DOWNLOAD_CHUNK]
-        log(f"  baixando precos {i + 1}-{i + len(chunk)} de {len(yf_symbols)} ...")
-        for attempt in range(3):
-            try:
-                data = yf.download(
-                    chunk,
-                    start=HIST_START,
-                    auto_adjust=True,
-                    progress=False,
-                    group_by="ticker",
-                    threads=True,
-                )
-                break
-            except Exception as exc:  # noqa: BLE001
-                log(f"    tentativa {attempt + 1} falhou: {exc}")
-                time.sleep(3)
-        else:
-            log(f"    lote {i} pulado apos 3 tentativas")
-            continue
-
-        # Reorganiza para formato longo: (ticker, Date, Close, Volume).
-        for sym in chunk:
-            try:
-                sub = data[sym][["Close", "Volume"]].copy()
-            except (KeyError, TypeError):
-                continue
-            sub = sub.dropna(how="all")
-            if sub.empty:
-                continue
-            sub["yf_symbol"] = sym
-            frames.append(sub)
-        time.sleep(1)
-
-    if not frames:
-        return pd.DataFrame()
-    return pd.concat(frames)
+def membership_at(current_set: set[str], changes: pd.DataFrame, date: pd.Timestamp) -> set[str]:
+    """Rebobina as mudancas para obter o conjunto de membros em `date`."""
+    state = set(current_set)
+    for _, r in changes.sort_values("date", ascending=False).iterrows():
+        if r["date"] <= date:
+            break
+        # Desfaz a mudanca: quem foi adicionado depois de `date` nao era membro;
+        # quem foi removido depois de `date` ainda era membro.
+        if r["add"]:
+            state.discard(r["add"])
+        if r["remove"]:
+            state.add(r["remove"])
+    return state
 
 
-def compute_metrics(prices: pd.DataFrame) -> pd.DataFrame:
-    """Calcula, por ticker: 1a/ultima data, anos, n_obs e volume financeiro medio."""
-    rows = []
-    if prices.empty:
-        return pd.DataFrame(
-            columns=[
-                "yf_symbol", "primeira_data", "ultima_data",
-                "anos_historico", "n_obs", "adv_usd",
-            ]
+def reconstruct_intervals(
+    current: pd.DataFrame,
+    changes: pd.DataFrame,
+    start: pd.Timestamp,
+    end: pd.Timestamp,
+) -> list[dict]:
+    """Constroi a lista de intervalos de pertencimento dentro de [start, end].
+
+    Cada item: {ticker, inicio, fim (None=ainda membro em `end`), entrada_real}.
+    """
+    current_set = set(current["Ticker"])
+    comp_entry = dict(zip(current["Ticker"], current["Data de entrada no indice"]))
+
+    members_start = membership_at(current_set, changes, start)
+
+    intervals: list[dict] = []
+    open_iv: dict[str, dict] = {}
+
+    pre_window = f"anterior a {start.date().isoformat()}"
+    for t in members_start:
+        entrada = comp_entry.get(t) if t in current_set else None
+        entrada = entrada if isinstance(entrada, str) and entrada else pre_window
+        open_iv[t] = {"inicio": start, "entrada_real": entrada}
+
+    chg_in = changes[(changes["date"] > start) & (changes["date"] <= end)].sort_values("date")
+    for _, r in chg_in.iterrows():
+        d = r["date"]
+        rt, at = r["remove"], r["add"]
+        if rt and rt in open_iv:
+            iv = open_iv.pop(rt)
+            intervals.append(
+                {"ticker": rt, "inicio": iv["inicio"], "fim": d, "entrada_real": iv["entrada_real"]}
+            )
+        if at and at not in open_iv:
+            open_iv[at] = {"inicio": d, "entrada_real": d.date().isoformat()}
+
+    for t, iv in open_iv.items():
+        intervals.append(
+            {"ticker": t, "inicio": iv["inicio"], "fim": None, "entrada_real": iv["entrada_real"]}
         )
-    for sym, g in prices.groupby("yf_symbol"):
-        g = g.dropna(subset=["Close"])
-        if g.empty:
-            continue
-        first = g.index.min()
-        last = g.index.max()
-        years = (last - first).days / 365.25
-        n_obs = int(g["Close"].notna().sum())
-        adv = float((g["Close"] * g["Volume"]).mean())
-        rows.append(
-            {
-                "yf_symbol": sym,
-                "primeira_data": first.date().isoformat(),
-                "ultima_data": last.date().isoformat(),
-                "anos_historico": round(years, 2),
-                "n_obs": n_obs,
-                "adv_usd": adv,
-            }
-        )
-    return pd.DataFrame(rows)
+
+    intervals.sort(key=lambda x: (x["ticker"], x["inicio"]))
+    return intervals
 
 
 # --------------------------------------------------------------------------- #
-# 3. Aplicar filtros e montar o universo
+# 3. Montagem do deliverable
 # --------------------------------------------------------------------------- #
 def build_universe() -> None:
-    log("[1/4] Baixando composicao do S&P 500 (Wikipedia)...")
-    constituents, changes = fetch_sp500_composition()
-    constituents.to_csv(DATA_DIR / "sp500_wikipedia_raw.csv", index=False)
-    if not changes.empty:
-        changes.to_csv(DATA_DIR / "sp500_mudancas_raw.csv", index=False)
-    log(f"      {len(constituents)} constituintes atuais coletados.")
+    log("[1/3] Baixando composicao atual + mudancas (Wikipedia)...")
+    current, changes_raw = fetch_sp500_tables()
+    current.to_csv(DATA_DIR / "sp500_wikipedia_raw.csv", index=False)
+    if not changes_raw.empty:
+        changes_raw.to_csv(DATA_DIR / "sp500_mudancas_raw.csv", index=False)
+    changes = parse_changes(changes_raw)
+    log(f"      {len(current)} constituintes atuais; {len(changes)} mudancas historicas.")
 
-    constituents["yf_symbol"] = constituents["Ticker"].map(to_yf_symbol)
+    log("[2/3] Reconstruindo pertencimento point-in-time...")
+    intervals = reconstruct_intervals(current, changes, ANALYSIS_START, ANALYSIS_END)
 
-    log("[2/4] Baixando historico de precos/volume (Yahoo Finance)...")
-    prices = download_prices(constituents["yf_symbol"].tolist())
-    metrics = compute_metrics(prices)
-    log(f"      metricas calculadas para {len(metrics)} ativos.")
+    sec = dict(zip(current["Ticker"], current["Setor"]))
+    sub = dict(zip(current["Ticker"], current["Subsetor"]))
+    current_set = set(current["Ticker"])
 
-    df = constituents.merge(metrics, on="yf_symbol", how="left")
+    rows = []
+    for iv in intervals:
+        t = iv["ticker"]
+        rows.append(
+            {
+                "Ticker": t,
+                "Setor": sec.get(t, "N/D"),
+                "Subsetor": sub.get(t, "N/D"),
+                "Data de entrada no indice": iv["entrada_real"],
+                "Data de saida do indice": iv["fim"].date().isoformat() if iv["fim"] else "N/A",
+                "Inicio na janela": iv["inicio"].date().isoformat(),
+                "Na composicao atual": "Sim" if t in current_set else "Nao",
+            }
+        )
+    full = pd.DataFrame(rows)
 
-    log("[3/4] Aplicando criterios de selecao...")
-    # Referencia de data = ultima data disponivel no painel (robusto a quando roda).
-    ref_end = pd.to_datetime(df["ultima_data"]).max()
+    # Diagnostico completo.
+    full.to_csv(DATA_DIR / "universo_intervalos.csv", index=False)
 
-    def reason(row) -> str:
-        motivos = []
-        if row["Ticker"] in KNOWN_ADRS:
-            motivos.append("ADR")
-        if pd.isna(row.get("n_obs")) or pd.isna(row.get("anos_historico")):
-            motivos.append("sem dados de preco")
-            return "; ".join(motivos)
-        if row["anos_historico"] < MIN_YEARS or row["n_obs"] < MIN_TRADING_DAYS:
-            motivos.append(f"historico < {MIN_YEARS:.0f} anos")
-        if pd.isna(row.get("adv_usd")) or row["adv_usd"] < MIN_ADV_USD:
-            motivos.append("liquidez insuficiente")
-        return "; ".join(motivos)
-
-    df["motivo_exclusao"] = df.apply(reason, axis=1)
-    df["aprovado"] = df["motivo_exclusao"].eq("")
-    df["Data de saida"] = "N/A"  # composicao atual: ativos ainda no indice
-
-    # Diagnostico completo (todos os candidatos).
-    diag_cols = [
-        "Ticker", "Empresa", "Setor", "Subsetor",
-        "Data de entrada no indice", "Data de saida",
-        "yf_symbol", "primeira_data", "ultima_data",
-        "anos_historico", "n_obs", "adv_usd",
-        "aprovado", "motivo_exclusao",
-    ]
-    diag = df[[c for c in diag_cols if c in df.columns]].copy()
-    diag.to_csv(DATA_DIR / "universo_diagnostico.csv", index=False)
-
-    excluidos = diag[~diag["aprovado"]].copy()
-    excluidos.to_csv(DATA_DIR / "universo_excluidos.csv", index=False)
-
-    # Deliverable: universo.csv (apenas aprovados, colunas da especificacao).
-    universo = df[df["aprovado"]].copy()
+    # Deliverable universo.csv (colunas da especificacao + saida e flag).
     out_cols = [
         "Ticker", "Setor", "Subsetor",
-        "Data de entrada no indice", "Data de saida",
+        "Data de entrada no indice", "Data de saida do indice",
+        "Na composicao atual",
     ]
-    universo = universo[out_cols].sort_values("Ticker").reset_index(drop=True)
-    universo.to_csv(ROOT / "universo.csv", index=False)
+    full[out_cols].to_csv(ROOT / "universo.csv", index=False)
 
-    log("[4/4] Resumo")
-    log(f"      Candidatos (S&P 500 atual): {len(df)}")
-    log(f"      Aprovados (universo final): {len(universo)}")
-    log(f"      Excluidos: {len(excluidos)}")
-    if not excluidos.empty:
-        by_reason = (
-            excluidos["motivo_exclusao"].value_counts().to_dict()
-        )
-        for motivo, qtd in by_reason.items():
-            log(f"        - {motivo}: {qtd}")
-    log(f"      Data de referencia (ultima cotacao): {ref_end.date() if pd.notna(ref_end) else 'N/D'}")
+    log("[3/3] Resumo")
+    n_tickers = full["Ticker"].nunique()
+    n_rows = len(full)
+    n_saidas = int((full["Data de saida do indice"] != "N/A").sum())
+    n_removidos = int((full["Na composicao atual"] == "Nao").sum())
+    log(f"      Tickers distintos no periodo: {n_tickers}")
+    log(f"      Intervalos de pertencimento : {n_rows}")
+    log(f"      Intervalos encerrados (saidas no periodo): {n_saidas}")
+    log(f"      Intervalos de nomes fora da composicao atual: {n_removidos}")
 
-    # Validacao do tamanho do universo (esperado 400-500).
-    if 400 <= len(universo) <= 500:
-        log("      OK: universo dentro do intervalo esperado (400-500).")
-    else:
-        log("      ATENCAO: universo FORA do intervalo 400-500 - revisar criterios.")
+    # Sanity check: membros em cada data de checagem (~500 esperado).
+    log("      Membros por data (sanity ~500):")
+    for d in CHECK_DATES:
+        n = len(membership_at(current_set, changes, d))
+        log(f"        {d.date().isoformat()}: {n}")
 
-    write_notes(df, universo, excluidos, ref_end, changes)
+    write_notes(full, current, changes, n_tickers, n_rows, n_saidas, n_removidos, current_set)
     log(f"\nArquivos gerados em: {ROOT}")
 
 
-def write_notes(df, universo, excluidos, ref_end, changes) -> None:
+def write_notes(full, current, changes, n_tickers, n_rows, n_saidas, n_removidos, current_set) -> None:
     """Gera a nota metodologica (NOTAS_ETAPA1.md)."""
-    n_total = len(df)
-    n_aprov = len(universo)
-    n_excl = len(excluidos)
-    ref = ref_end.date().isoformat() if pd.notna(ref_end) else "N/D"
-    by_reason = excluidos["motivo_exclusao"].value_counts().to_dict() if n_excl else {}
+    membros_por_data = {
+        d.date().isoformat(): len(membership_at(current_set, changes, d)) for d in CHECK_DATES
+    }
+    # Distribuicao setorial dos tickers distintos (1a ocorrencia por ticker).
     setores = (
-        universo["Setor"].value_counts() if "Setor" in universo else pd.Series(dtype=int)
+        full.drop_duplicates("Ticker")["Setor"].value_counts()
+        if "Setor" in full else pd.Series(dtype=int)
     )
 
     linhas = [
-        "# Etapa 1 - Notas Metodologicas (Definicao do Universo)",
+        "# Etapa 1 - Notas Metodologicas (Universo Point-in-Time)",
         "",
-        f"- Fonte da composicao: Wikipedia - *List of S&P 500 companies* ({WIKI_URL}).",
-        "- Fonte de precos/volume: Yahoo Finance (`yfinance`).",
-        f"- Data de referencia (ultima cotacao disponivel): **{ref}**.",
-        f"- Periodo de historico baixado: a partir de {HIST_START}.",
+        f"- Fonte da composicao e mudancas: Wikipedia - *List of S&P 500 companies* ({WIKI_URL}).",
+        f"- Janela de analise: **{ANALYSIS_START.date()} a {ANALYSIS_END.date()}**.",
+        f"- Constituintes atuais (snapshot): **{len(current)}**.",
+        f"- Mudancas historicas carregadas: **{len(changes)}**.",
         "",
-        "## Criterios aplicados",
-        f"1. **Excluir ADRs.** O S&P 500 exige domicilio nos EUA, portanto ADRs nao "
-        f"integram o indice por construcao. Mantida lista de seguranca "
-        f"(`KNOWN_ADRS`), atualmente vazia.",
-        f"2. **Historico minimo de 5 anos.** Exigido `anos_historico >= {MIN_YEARS:.0f}` "
-        f"e `n_obs >= {MIN_TRADING_DAYS}` pregoes.",
-        f"3. **Liquidez minima.** Exigido volume financeiro diario medio "
-        f"(`Close*Volume`) `>= US$ {MIN_ADV_USD:,.0f}`.",
+        "## Abordagem",
+        "O universo e **variavel no tempo (point-in-time)**: reconstruimos quais",
+        "acoes eram constituintes do S&P 500 em cada momento da janela, incluindo",
+        "as que **sairam ou foram deslistadas**. Isso elimina o vies de",
+        "sobrevivencia. Nao ha filtro estatico de 'X anos de historico ate hoje'.",
+        "",
+        "A elegibilidade final de cada ativo em cada rebalanceamento e decidida no",
+        "backtest (Etapas 6-8), exigindo apenas:",
+        "1. ser constituinte na data t (resolvido aqui), e",
+        "2. ter >= 1 janela de estimacao de historico antes de t (checagem point-in-time",
+        "   na coleta/backtest).",
+        "",
+        "A **liquidez** tambem passa a ser checagem point-in-time na coleta (Etapa 2),",
+        "e nao criterio de admissao no universo.",
+        "",
+        "## Reconstrucao",
+        "1. Composicao atual (tabela 1 da Wikipedia) + mudancas (tabela 2).",
+        "2. Rebobina-se as mudancas a partir do conjunto atual para obter a",
+        "   composicao em cada data.",
+        "3. Avanca-se cronologicamente abrindo/fechando intervalos de pertencimento.",
         "",
         "## Resultado",
-        f"- Candidatos (constituintes atuais): **{n_total}**",
-        f"- Universo final aprovado: **{n_aprov}**",
-        f"- Excluidos: **{n_excl}**",
-    ]
-    for motivo, qtd in by_reason.items():
-        linhas.append(f"  - {motivo}: {qtd}")
-    linhas += [
+        f"- Tickers distintos que pertenceram ao indice no periodo: **{n_tickers}**",
+        f"- Intervalos de pertencimento (linhas em `universo.csv`): **{n_rows}**",
+        f"- Saidas registradas dentro do periodo: **{n_saidas}**",
+        f"- Nomes fora da composicao atual (capturados, antes invisiveis): **{n_removidos}**",
         "",
-        "## Distribuicao setorial do universo final",
+        "### Sanity check - membros por data (esperado ~500)",
     ]
+    for d, n in membros_por_data.items():
+        linhas.append(f"- {d}: {n}")
+
+    linhas += ["", "## Distribuicao setorial (tickers distintos)"]
     for setor, qtd in setores.items():
         linhas.append(f"- {setor}: {qtd}")
 
     linhas += [
         "",
-        "## Tratamento do vies de sobrevivencia",
-        "O deliverable `universo.csv` parte da composicao **atual** do S&P 500, o que,",
-        "isoladamente, embute vies de sobrevivencia (empresas removidas/deslistadas",
-        "no passado nao aparecem). Para mitigar e documentar:",
-        "",
-        "- A tabela de **mudancas historicas** do indice foi salva em",
-        "  `data/sp500_mudancas_raw.csv` (entradas e saidas com datas), permitindo",
-        "  reconstruir constituintes passados nas etapas seguintes.",
-        "- A coluna **`Data de saida`** ja existe no schema (preenchida com `N/A` para",
-        "  os ativos atuais) para receber ativos historicos quando incorporados.",
-        "- Todas as exclusoes ficam registradas em `data/universo_excluidos.csv` com o",
-        "  respectivo motivo, e o diagnostico completo (metricas por ativo) em",
-        "  `data/universo_diagnostico.csv`.",
-        "",
-        "> Recomendacao para a Etapa 2: ao baixar precos, incluir tambem os ativos",
-        "> removidos do indice durante o periodo de analise (a partir de",
-        "> `sp500_mudancas_raw.csv`) e preencher `Data de saida`, eliminando o vies.",
+        "## Limitacoes conhecidas",
+        "- Setor/Subsetor (GICS) de nomes ja removidos da composicao atual saem",
+        "  como `N/D` (a tabela atual da Wikipedia nao os lista); podem ser",
+        "  preenchidos na Etapa 2 a partir de outra fonte.",
+        "- Mudancas de ticker/renomeacoes podem gerar pequeno ruido de identidade.",
+        "- `Data de entrada no indice` aparece como 'anterior a "
+        f"{ANALYSIS_START.date()}' quando o ativo ja era membro antes da janela.",
         "",
         "## Reproducao",
         "```",
