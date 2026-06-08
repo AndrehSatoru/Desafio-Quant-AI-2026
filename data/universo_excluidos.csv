@@ -1,0 +1,37 @@
+Ticker,Empresa,Setor,Subsetor,Data de entrada no indice,Data de saida,yf_symbol,primeira_data,ultima_data,anos_historico,n_obs,adv_usd,aprovado,motivo_exclusao
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2023-09-18,N/A,ABNB,2020-12-10,2026-06-08,5.49,1378,786028389.8537229,False,historico < 10 anos
+APP,AppLovin,Information Technology,Application Software,2025-09-22,N/A,APP,2021-04-15,2026-06-08,5.15,1293,942742131.3581989,False,historico < 10 anos
+CARR,Carrier Global,Industrials,Building Products,2020-04-03,N/A,CARR,2020-03-19,2026-06-08,6.22,1563,253086525.2664446,False,historico < 10 anos
+CVNA,Carvana,Consumer Discretionary,Automotive Retail,2025-12-22,N/A,CVNA,2017-04-28,2026-06-08,9.11,2290,427985119.6133797,False,historico < 10 anos
+COIN,Coinbase,Financials,Financial Exchanges & Data,2025-05-19,N/A,COIN,2021-04-14,2026-06-08,5.15,1294,1867693926.3155754,False,historico < 10 anos
+CEG,Constellation Energy,Utilities,Electric Utilities,2022-02-02,N/A,CEG,2022-01-19,2026-06-08,4.38,1100,536157318.8141577,False,historico < 10 anos
+CTVA,Corteva,Materials,Fertilizers & Agricultural Chemicals,2019-06-03,N/A,CTVA,2019-05-24,2026-06-08,7.04,1769,185598718.45815378,False,historico < 10 anos
+CRWD,CrowdStrike,Information Technology,Systems Software,2024-06-24,N/A,CRWD,2019-06-12,2026-06-08,6.99,1757,941364146.8961095,False,historico < 10 anos
+DDOG,Datadog,Information Technology,Application Software,2025-07-09,N/A,DDOG,2019-09-19,2026-06-08,6.72,1688,484960530.39523035,False,historico < 10 anos
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",2024-09-23,N/A,DELL,2016-08-17,2026-06-08,9.81,2465,402262999.13016254,False,historico < 10 anos
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,2025-03-24,N/A,DASH,2020-12-09,2026-06-08,5.49,1379,576504453.2142533,False,historico < 10 anos
+DOW,Dow Inc.,Materials,Commodity Chemicals,2019-04-01,N/A,DOW,2019-03-20,2026-06-08,7.22,1815,235351196.17565954,False,historico < 10 anos
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,2025-03-24,N/A,EXE,2021-02-10,2026-06-08,5.32,1337,192026108.29406136,False,historico < 10 anos
+FDXF,FedEx Freight,Industrials,Cargo Ground Transportation,2026-06-01,N/A,FDXF,2026-05-27,2026-06-08,0.03,9,397676526.3694865,False,historico < 10 anos
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,2016-07-01,N/A,FTV,2016-07-05,2026-06-08,9.92,2496,154085485.42699975,False,historico < 10 anos
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,2019-03-19,N/A,FOXA,2019-03-12,2026-06-08,7.24,1821,141031458.0998839,False,historico < 10 anos
+FOX,Fox Corporation (Class B),Communication Services,Broadcasting,2019-03-19,N/A,FOX,2019-03-13,2026-06-08,7.24,1820,47169556.863755815,False,historico < 10 anos
+GEHC,GE HealthCare,Health Care,Health Care Equipment,2023-01-04,N/A,GEHC,2022-12-15,2026-06-08,3.48,871,255793857.49236634,False,historico < 10 anos
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,2024-04-02,N/A,GEV,2024-03-27,2026-06-08,2.2,551,1439254946.119743,False,historico < 10 anos
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,2016-10-21,N/A,HWM,2016-11-01,2026-06-08,9.6,2412,166411954.72621575,False,historico < 10 anos
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,2020-03-03,N/A,IR,2017-05-12,2026-06-08,9.07,2280,132613494.0823337,False,historico < 10 anos
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,2022-09-19,N/A,INVH,2017-02-01,2026-06-08,9.35,2350,95970228.0159933,False,historico < 10 anos
+KVUE,Kenvue,Consumer Staples,Personal Care Products,2023-08-25,N/A,KVUE,2023-05-04,2026-06-08,3.1,776,436443147.27661556,False,historico < 10 anos
+MRNA,Moderna,Health Care,Biotechnology,2021-07-21,N/A,MRNA,2018-12-07,2026-06-08,7.5,1884,984985820.9154797,False,historico < 10 anos
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,2020-04-03,N/A,OTIS,2020-03-19,2026-06-08,6.22,1563,190402583.50630403,False,historico < 10 anos
+PLTR,Palantir Technologies,Information Technology,Application Software,2024-09-23,N/A,PLTR,2020-09-30,2026-06-08,5.69,1428,3188978919.157247,False,historico < 10 anos
+Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,2025-11-03,N/A,Q,2025-10-27,2026-06-08,0.61,154,248420798.87727216,False,historico < 10 anos
+HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,2025-09-22,N/A,HOOD,2021-07-29,2026-06-08,4.86,1220,1074483769.970063,False,historico < 10 anos
+SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",2025-11-28,N/A,SNDK,2025-02-13,2026-06-08,1.31,330,5067780053.238153,False,historico < 10 anos
+SOLV,Solventum,Health Care,Health Care Technology,2024-04-01,N/A,SOLV,2024-03-26,2026-06-08,2.2,552,91854115.75075026,False,historico < 10 anos
+TTD,Trade Desk (The),Communication Services,Advertising,2025-07-18,N/A,TTD,2016-09-21,2026-06-08,9.71,2441,366529469.41377246,False,historico < 10 anos
+UBER,Uber,Industrials,Passenger Ground Transportation,2023-12-18,N/A,UBER,2019-05-10,2026-06-08,7.08,1779,1141906458.2396603,False,historico < 10 anos
+VLTO,Veralto,Industrials,Environmental & Facilities Services,2023-10-02,N/A,VLTO,2023-10-04,2026-06-08,2.68,671,158940322.32535374,False,historico < 10 anos
+VRT,Vertiv,Industrials,Electrical Components & Equipment,2026-03-23,N/A,VRT,2018-08-02,2026-06-08,7.85,1972,360866573.6448905,False,historico < 10 anos
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,2022-06-08,N/A,VICI,2018-01-02,2026-06-08,8.43,2119,141927384.7459982,False,historico < 10 anos
+VST,Vistra Corp.,Utilities,Electric Utilities,2024-05-08,N/A,VST,2016-10-05,2026-06-08,9.67,2431,261463077.43646836,False,historico < 10 anos

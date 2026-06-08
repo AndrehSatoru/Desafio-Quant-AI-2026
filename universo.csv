@@ -1,0 +1,468 @@
+Ticker,Setor,Subsetor,Data de entrada no indice,Data de saida
+A,Health Care,Life Sciences Tools & Services,2000-06-05,N/A
+AAPL,Information Technology,"Technology Hardware, Storage & Peripherals",1982-11-30,N/A
+ABBV,Health Care,Biotechnology,2012-12-31,N/A
+ABT,Health Care,Health Care Equipment,1957-03-04,N/A
+ACGL,Financials,Property & Casualty Insurance,2022-11-01,N/A
+ACN,Information Technology,IT Consulting & Other Services,2011-07-06,N/A
+ADBE,Information Technology,Application Software,1997-05-05,N/A
+ADI,Information Technology,Semiconductors,1999-10-12,N/A
+ADM,Consumer Staples,Agricultural Products & Services,1957-03-04,N/A
+ADP,Industrials,Human Resource & Employment Services,1981-03-31,N/A
+ADSK,Information Technology,Application Software,1989-12-01,N/A
+AEE,Utilities,Multi-Utilities,1991-09-19,N/A
+AEP,Utilities,Electric Utilities,1957-03-04,N/A
+AES,Utilities,Independent Power Producers & Energy Traders,1998-10-02,N/A
+AFL,Financials,Life & Health Insurance,1999-05-28,N/A
+AIG,Financials,Multi-line Insurance,1980-03-31,N/A
+AIZ,Financials,Multi-line Insurance,2007-04-10,N/A
+AJG,Financials,Insurance Brokers,2016-05-31,N/A
+AKAM,Information Technology,Internet Services & Infrastructure,2007-07-12,N/A
+ALB,Materials,Specialty Chemicals,2016-07-01,N/A
+ALGN,Health Care,Health Care Supplies,2017-06-19,N/A
+ALL,Financials,Property & Casualty Insurance,1995-07-13,N/A
+ALLE,Industrials,Building Products,2013-12-02,N/A
+AMAT,Information Technology,Semiconductor Materials & Equipment,1995-03-16,N/A
+AMCR,Materials,Paper & Plastic Packaging Products & Materials,2019-06-07,N/A
+AMD,Information Technology,Semiconductors,2017-03-20,N/A
+AME,Industrials,Electrical Components & Equipment,2013-09-23,N/A
+AMGN,Health Care,Biotechnology,1992-01-02,N/A
+AMP,Financials,Asset Management & Custody Banks,2005-10-03,N/A
+AMT,Real Estate,Telecom Tower REITs,2007-11-19,N/A
+AMZN,Consumer Discretionary,Broadline Retail,2005-11-18,N/A
+ANET,Information Technology,Communications Equipment,2018-08-28,N/A
+AON,Financials,Insurance Brokers,1996-04-23,N/A
+AOS,Industrials,Building Products,2017-07-26,N/A
+APA,Energy,Oil & Gas Exploration & Production,1997-07-28,N/A
+APD,Materials,Industrial Gases,1985-04-30,N/A
+APH,Information Technology,Electronic Components,2008-09-30,N/A
+APO,Financials,Asset Management & Custody Banks,2024-12-23,N/A
+APTV,Consumer Discretionary,Automotive Parts & Equipment,2012-12-24,N/A
+ARE,Real Estate,Office REITs,2017-03-20,N/A
+ARES,Financials,Asset Management & Custody Banks,2025-12-11,N/A
+ATO,Utilities,Gas Utilities,2019-02-15,N/A
+AVB,Real Estate,Multi-Family Residential REITs,2007-01-10,N/A
+AVGO,Information Technology,Semiconductors,2014-05-08,N/A
+AVY,Materials,Paper & Plastic Packaging Products & Materials,1987-12-31,N/A
+AWK,Utilities,Water Utilities,2016-03-04,N/A
+AXON,Industrials,Aerospace & Defense,2023-05-04,N/A
+AXP,Financials,Consumer Finance,1976-06-30,N/A
+AZO,Consumer Discretionary,Automotive Retail,1997-01-02,N/A
+BA,Industrials,Aerospace & Defense,1957-03-04,N/A
+BAC,Financials,Diversified Banks,1976-06-30,N/A
+BALL,Materials,"Metal, Glass & Plastic Containers",1984-10-31,N/A
+BAX,Health Care,Health Care Equipment,1972-09-30,N/A
+BBY,Consumer Discretionary,Computer & Electronics Retail,1999-06-29,N/A
+BDX,Health Care,Health Care Equipment,1972-09-30,N/A
+BEN,Financials,Asset Management & Custody Banks,1998-04-30,N/A
+BF.B,Consumer Staples,Distillers & Vintners,1982-10-31,N/A
+BG,Consumer Staples,Agricultural Products & Services,2023-03-15,N/A
+BIIB,Health Care,Biotechnology,2003-11-13,N/A
+BKNG,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2009-11-06,N/A
+BKR,Energy,Oil & Gas Equipment & Services,2017-07-07,N/A
+BLDR,Industrials,Building Products,2023-12-18,N/A
+BLK,Financials,Asset Management & Custody Banks,2011-04-04,N/A
+BMY,Health Care,Pharmaceuticals,1957-03-04,N/A
+BNY,Financials,Asset Management & Custody Banks,1995-03-31,N/A
+BR,Industrials,Data Processing & Outsourced Services,2018-06-18,N/A
+BRK.B,Financials,Multi-Sector Holdings,2010-02-16,N/A
+BRO,Financials,Insurance Brokers,2021-09-20,N/A
+BSX,Health Care,Health Care Equipment,1995-02-24,N/A
+BX,Financials,Asset Management & Custody Banks,2023-09-18,N/A
+BXP,Real Estate,Office REITs,2006-04-03,N/A
+C,Financials,Diversified Banks,1988-05-31,N/A
+CAG,Consumer Staples,Packaged Foods & Meats,1983-08-31,N/A
+CAH,Health Care,Health Care Distributors,1997-05-27,N/A
+CASY,Consumer Staples,Food Retail,2026-04-09,N/A
+CAT,Industrials,Construction Machinery & Heavy Transportation Equipment,1957-03-04,N/A
+CB,Financials,Property & Casualty Insurance,2010-07-15,N/A
+CBOE,Financials,Financial Exchanges & Data,2017-03-01,N/A
+CBRE,Real Estate,Real Estate Services,2006-11-10,N/A
+CCI,Real Estate,Telecom Tower REITs,2012-03-14,N/A
+CCL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1998-12-22,N/A
+CDNS,Information Technology,Application Software,2017-09-18,N/A
+CDW,Information Technology,Technology Distributors,2019-09-23,N/A
+CF,Materials,Fertilizers & Agricultural Chemicals,2008-08-27,N/A
+CFG,Financials,Regional Banks,2016-01-29,N/A
+CHD,Consumer Staples,Household Products,2015-12-29,N/A
+CHRW,Industrials,Air Freight & Logistics,2007-03-02,N/A
+CHTR,Communication Services,Cable & Satellite,2016-09-08,N/A
+CI,Health Care,Health Care Services,1976-06-30,N/A
+CIEN,Information Technology,Communications Equipment,2026-02-09,N/A
+CINF,Financials,Property & Casualty Insurance,1997-12-18,N/A
+CL,Consumer Staples,Household Products,1957-03-04,N/A
+CLX,Consumer Staples,Household Products,1969-03-31,N/A
+CMCSA,Communication Services,Cable & Satellite,2002-11-19,N/A
+CME,Financials,Financial Exchanges & Data,2006-08-11,N/A
+CMG,Consumer Discretionary,Restaurants,2011-04-28,N/A
+CMI,Industrials,Construction Machinery & Heavy Transportation Equipment,1965-03-31,N/A
+CMS,Utilities,Multi-Utilities,1957-03-04,N/A
+CNC,Health Care,Managed Health Care,2016-03-30,N/A
+CNP,Utilities,Multi-Utilities,1985-07-31,N/A
+COF,Financials,Consumer Finance,1998-07-01,N/A
+COHR,Information Technology,Electronic Components,2026-03-23,N/A
+COO,Health Care,Health Care Supplies,2016-09-23,N/A
+COP,Energy,Oil & Gas Exploration & Production,1957-03-04,N/A
+COR,Health Care,Health Care Distributors,2001-08-30,N/A
+COST,Consumer Staples,Consumer Staples Merchandise Retail,1993-10-01,N/A
+CPAY,Financials,Transaction & Payment Processing Services,2018-06-20,N/A
+CPB,Consumer Staples,Packaged Foods & Meats,1957-03-04,N/A
+CPRT,Industrials,Diversified Support Services,2018-07-02,N/A
+CPT,Real Estate,Multi-Family Residential REITs,2022-04-04,N/A
+CRH,Materials,Construction Materials,2025-12-22,N/A
+CRL,Health Care,Life Sciences Tools & Services,2021-05-14,N/A
+CRM,Information Technology,Application Software,2008-09-15,N/A
+CSCO,Information Technology,Communications Equipment,1993-12-01,N/A
+CSGP,Real Estate,Real Estate Services,2022-09-19,N/A
+CSX,Industrials,Rail Transportation,1957-03-04,N/A
+CTAS,Industrials,Diversified Support Services,2001-03-01,N/A
+CTSH,Information Technology,IT Consulting & Other Services,2006-11-17,N/A
+CVS,Health Care,Health Care Services,1957-03-04,N/A
+CVX,Energy,Integrated Oil & Gas,1957-03-04,N/A
+D,Utilities,Multi-Utilities,2016-11-30,N/A
+DAL,Industrials,Passenger Airlines,2013-09-11,N/A
+DD,Materials,Specialty Chemicals,2019-06-03,N/A
+DE,Industrials,Agricultural & Farm Machinery,1957-03-04,N/A
+DECK,Consumer Discretionary,Footwear,2024-03-18,N/A
+DG,Consumer Staples,Consumer Staples Merchandise Retail,2012-12-03,N/A
+DGX,Health Care,Health Care Services,2002-12-12,N/A
+DHI,Consumer Discretionary,Homebuilding,2005-06-22,N/A
+DHR,Health Care,Life Sciences Tools & Services,1998-11-18,N/A
+DIS,Communication Services,Movies & Entertainment,1976-06-30,N/A
+DLR,Real Estate,Data Center REITs,2016-05-18,N/A
+DLTR,Consumer Staples,Consumer Staples Merchandise Retail,2011-12-19,N/A
+DOC,Real Estate,Health Care REITs,2008-03-31,N/A
+DOV,Industrials,Industrial Machinery & Supplies & Components,1985-10-31,N/A
+DPZ,Consumer Discretionary,Restaurants,2020-05-12,N/A
+DRI,Consumer Discretionary,Restaurants,1995-05-31,N/A
+DTE,Utilities,Multi-Utilities,1957-03-04,N/A
+DUK,Utilities,Electric Utilities,1976-06-30,N/A
+DVA,Health Care,Health Care Services,2008-07-31,N/A
+DVN,Energy,Oil & Gas Exploration & Production,2000-08-30,N/A
+DXCM,Health Care,Health Care Equipment,2020-05-12,N/A
+EA,Communication Services,Interactive Home Entertainment,2002-07-22,N/A
+EBAY,Consumer Discretionary,Broadline Retail,2002-07-22,N/A
+ECL,Materials,Specialty Chemicals,1989-01-31,N/A
+ED,Utilities,Multi-Utilities,1957-03-04,N/A
+EFX,Industrials,Research & Consulting Services,1997-06-19,N/A
+EG,Financials,Reinsurance,2017-06-19,N/A
+EIX,Utilities,Electric Utilities,1957-03-04,N/A
+EL,Consumer Staples,Personal Care Products,2006-01-05,N/A
+ELV,Health Care,Managed Health Care,2002-07-25,N/A
+EME,Industrials,Construction & Engineering,2025-09-22,N/A
+EMR,Industrials,Electrical Components & Equipment,1965-03-31,N/A
+EOG,Energy,Oil & Gas Exploration & Production,2000-11-02,N/A
+EQIX,Real Estate,Data Center REITs,2015-03-20,N/A
+EQR,Real Estate,Multi-Family Residential REITs,2001-12-03,N/A
+EQT,Energy,Oil & Gas Exploration & Production,2022-10-03,N/A
+ERIE,Financials,Insurance Brokers,2024-09-23,N/A
+ES,Utilities,Electric Utilities,2009-07-24,N/A
+ESS,Real Estate,Multi-Family Residential REITs,2014-04-02,N/A
+ETN,Industrials,Electrical Components & Equipment,1957-03-04,N/A
+ETR,Utilities,Electric Utilities,1957-03-04,N/A
+EVRG,Utilities,Electric Utilities,2018-06-05,N/A
+EW,Health Care,Health Care Equipment,2011-04-01,N/A
+EXC,Utilities,Electric Utilities,1957-03-04,N/A
+EXPD,Industrials,Air Freight & Logistics,2007-10-10,N/A
+EXPE,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2007-10-02,N/A
+EXR,Real Estate,Self-Storage REITs,2016-01-19,N/A
+F,Consumer Discretionary,Automobile Manufacturers,1957-03-04,N/A
+FANG,Energy,Oil & Gas Exploration & Production,2018-12-03,N/A
+FAST,Industrials,Trading Companies & Distributors,2008-09-15,N/A
+FCX,Materials,Copper,2011-07-01,N/A
+FDS,Financials,Financial Exchanges & Data,2021-12-20,N/A
+FDX,Industrials,Air Freight & Logistics,1980-12-31,N/A
+FE,Utilities,Electric Utilities,1997-11-28,N/A
+FFIV,Information Technology,Communications Equipment,2010-12-20,N/A
+FICO,Information Technology,Application Software,2023-03-20,N/A
+FIS,Financials,Transaction & Payment Processing Services,2006-11-10,N/A
+FISV,Financials,Transaction & Payment Processing Services,2001-04-02,N/A
+FITB,Financials,Regional Banks,1996-03-29,N/A
+FIX,Industrials,Construction & Engineering,2025-12-22,N/A
+FRT,Real Estate,Retail REITs,2016-02-01,N/A
+FSLR,Information Technology,Semiconductors,2022-12-19,N/A
+FTNT,Information Technology,Systems Software,2018-10-11,N/A
+GD,Industrials,Aerospace & Defense,1957-03-04,N/A
+GDDY,Information Technology,Internet Services & Infrastructure,2024-06-24,N/A
+GE,Industrials,Aerospace & Defense,1957-03-04,N/A
+GEN,Information Technology,Systems Software,2003-03-25,N/A
+GILD,Health Care,Biotechnology,2004-07-01,N/A
+GIS,Consumer Staples,Packaged Foods & Meats,1957-03-04,N/A
+GL,Financials,Life & Health Insurance,1989-04-30,N/A
+GLW,Information Technology,Electronic Components,1995-02-27,N/A
+GM,Consumer Discretionary,Automobile Manufacturers,2013-06-06,N/A
+GNRC,Industrials,Electrical Components & Equipment,2021-03-22,N/A
+GOOG,Communication Services,Interactive Media & Services,2014-04-03,N/A
+GOOGL,Communication Services,Interactive Media & Services,2006-04-03,N/A
+GPC,Consumer Discretionary,Distributors,1973-12-31,N/A
+GPN,Financials,Transaction & Payment Processing Services,2016-04-25,N/A
+GRMN,Consumer Discretionary,Consumer Electronics,2012-12-12,N/A
+GS,Financials,Investment Banking & Brokerage,2002-07-22,N/A
+GWW,Industrials,Industrial Machinery & Supplies & Components,1981-06-30,N/A
+HAL,Energy,Oil & Gas Equipment & Services,1957-03-04,N/A
+HAS,Consumer Discretionary,Leisure Products,1984-09-30,N/A
+HBAN,Financials,Regional Banks,1997-08-28,N/A
+HCA,Health Care,Health Care Facilities,2015-01-27,N/A
+HD,Consumer Discretionary,Home Improvement Retail,1988-03-31,N/A
+HIG,Financials,Property & Casualty Insurance,1957-03-04,N/A
+HII,Industrials,Aerospace & Defense,2018-01-03,N/A
+HLT,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2017-06-19,N/A
+HON,Industrials,Industrial Conglomerates,1957-03-04,N/A
+HPE,Information Technology,"Technology Hardware, Storage & Peripherals",2015-11-02,N/A
+HPQ,Information Technology,"Technology Hardware, Storage & Peripherals",1974-12-31,N/A
+HRL,Consumer Staples,Packaged Foods & Meats,2009-03-04,N/A
+HSIC,Health Care,Health Care Distributors,2015-03-17,N/A
+HST,Real Estate,Hotel & Resort REITs,2007-03-20,N/A
+HSY,Consumer Staples,Packaged Foods & Meats,1957-03-04,N/A
+HUBB,Industrials,Industrial Machinery & Supplies & Components,2023-10-18,N/A
+HUM,Health Care,Managed Health Care,2012-12-10,N/A
+IBKR,Financials,Investment Banking & Brokerage,2025-08-28,N/A
+IBM,Information Technology,IT Consulting & Other Services,1957-03-04,N/A
+ICE,Financials,Financial Exchanges & Data,2007-09-26,N/A
+IDXX,Health Care,Health Care Equipment,2017-01-05,N/A
+IEX,Industrials,Industrial Machinery & Supplies & Components,2019-08-09,N/A
+IFF,Materials,Specialty Chemicals,1976-03-31,N/A
+INCY,Health Care,Biotechnology,2017-02-28,N/A
+INTC,Information Technology,Semiconductors,1976-12-31,N/A
+INTU,Information Technology,Application Software,2000-12-05,N/A
+IP,Materials,Paper & Plastic Packaging Products & Materials,1957-03-04,N/A
+IQV,Health Care,Life Sciences Tools & Services,2017-08-29,N/A
+IRM,Real Estate,Other Specialized REITs,2009-01-06,N/A
+ISRG,Health Care,Health Care Equipment,2008-06-02,N/A
+IT,Information Technology,IT Consulting & Other Services,2017-04-05,N/A
+ITW,Industrials,Industrial Machinery & Supplies & Components,1986-02-28,N/A
+IVZ,Financials,Asset Management & Custody Banks,2008-08-21,N/A
+J,Industrials,Construction & Engineering,2007-10-26,N/A
+JBHT,Industrials,Cargo Ground Transportation,2015-07-01,N/A
+JBL,Information Technology,Electronic Manufacturing Services,2023-12-18,N/A
+JCI,Industrials,Building Products,2010-08-27,N/A
+JKHY,Financials,Transaction & Payment Processing Services,2018-11-13,N/A
+JNJ,Health Care,Pharmaceuticals,1973-06-30,N/A
+JPM,Financials,Diversified Banks,1975-06-30,N/A
+KDP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,2022-06-21,N/A
+KEY,Financials,Regional Banks,1994-03-01,N/A
+KEYS,Information Technology,Electronic Equipment & Instruments,2018-11-06,N/A
+KHC,Consumer Staples,Packaged Foods & Meats,2015-07-06,N/A
+KIM,Real Estate,Retail REITs,2006-04-04,N/A
+KKR,Financials,Asset Management & Custody Banks,2024-06-24,N/A
+KLAC,Information Technology,Semiconductor Materials & Equipment,1997-09-30,N/A
+KMB,Consumer Staples,Household Products,1957-03-04,N/A
+KMI,Energy,Oil & Gas Storage & Transportation,2012-05-25,N/A
+KO,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1957-03-04,N/A
+KR,Consumer Staples,Food Retail,1957-03-04,N/A
+L,Financials,Multi-line Insurance,1995-05-31,N/A
+LDOS,Industrials,Diversified Support Services,2019-08-09,N/A
+LEN,Consumer Discretionary,Homebuilding,2005-10-04,N/A
+LH,Health Care,Health Care Services,2004-11-01,N/A
+LHX,Industrials,Aerospace & Defense,2008-09-22,N/A
+LII,Industrials,Building Products,2024-12-23,N/A
+LIN,Materials,Industrial Gases,1992-07-01,N/A
+LITE,Information Technology,Communications Equipment,2026-03-23,N/A
+LLY,Health Care,Pharmaceuticals,1970-12-31,N/A
+LMT,Industrials,Aerospace & Defense,1957-03-04,N/A
+LNT,Utilities,Electric Utilities,2016-07-01,N/A
+LOW,Consumer Discretionary,Home Improvement Retail,1984-02-29,N/A
+LRCX,Information Technology,Semiconductor Materials & Equipment,2012-06-29,N/A
+LULU,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2023-10-18,N/A
+LUV,Industrials,Passenger Airlines,1994-07-01,N/A
+LVS,Consumer Discretionary,Casinos & Gaming,2019-10-03,N/A
+LYB,Materials,Specialty Chemicals,2012-09-05,N/A
+LYV,Communication Services,Movies & Entertainment,2019-12-23,N/A
+MA,Financials,Transaction & Payment Processing Services,2008-07-18,N/A
+MAA,Real Estate,Multi-Family Residential REITs,2016-12-02,N/A
+MAR,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1998-05-29,N/A
+MAS,Industrials,Building Products,1981-06-30,N/A
+MCD,Consumer Discretionary,Restaurants,1970-06-30,N/A
+MCHP,Information Technology,Semiconductors,2007-09-07,N/A
+MCK,Health Care,Health Care Distributors,1999-01-13,N/A
+MCO,Financials,Financial Exchanges & Data,1998-07-01,N/A
+MDLZ,Consumer Staples,Packaged Foods & Meats,2012-10-02,N/A
+MDT,Health Care,Health Care Equipment,1986-10-31,N/A
+MET,Financials,Life & Health Insurance,2000-12-11,N/A
+META,Communication Services,Interactive Media & Services,2013-12-23,N/A
+MGM,Consumer Discretionary,Casinos & Gaming,2017-07-26,N/A
+MKC,Consumer Staples,Packaged Foods & Meats,2003-03-20,N/A
+MLM,Materials,Construction Materials,2014-07-02,N/A
+MMM,Industrials,Industrial Conglomerates,1957-03-04,N/A
+MNST,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,2012-06-28,N/A
+MO,Consumer Staples,Tobacco,1957-03-04,N/A
+MOS,Materials,Fertilizers & Agricultural Chemicals,2011-09-26,N/A
+MPC,Energy,Oil & Gas Refining & Marketing,2011-07-01,N/A
+MPWR,Information Technology,Semiconductors,2021-02-12,N/A
+MRK,Health Care,Pharmaceuticals,1957-03-04,N/A
+MRSH,Financials,Insurance Brokers,1987-08-31,N/A
+MS,Financials,Investment Banking & Brokerage,1993-07-29,N/A
+MSCI,Financials,Financial Exchanges & Data,2018-04-04,N/A
+MSFT,Information Technology,Systems Software,1994-06-01,N/A
+MSI,Information Technology,Communications Equipment,1957-03-04,N/A
+MTB,Financials,Regional Banks,2004-02-23,N/A
+MTD,Health Care,Life Sciences Tools & Services,2016-09-06,N/A
+MU,Information Technology,Semiconductors,1994-09-27,N/A
+NCLH,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2017-10-13,N/A
+NDAQ,Financials,Financial Exchanges & Data,2008-10-22,N/A
+NDSN,Industrials,Industrial Machinery & Supplies & Components,2022-02-15,N/A
+NEE,Utilities,Multi-Utilities,1976-06-30,N/A
+NEM,Materials,Gold,1969-06-30,N/A
+NFLX,Communication Services,Movies & Entertainment,2010-12-20,N/A
+NI,Utilities,Multi-Utilities,2000-11-02,N/A
+NKE,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1988-11-30,N/A
+NOC,Industrials,Aerospace & Defense,1957-03-04,N/A
+NOW,Information Technology,Systems Software,2019-11-21,N/A
+NRG,Utilities,Independent Power Producers & Energy Traders,2010-01-29,N/A
+NSC,Industrials,Rail Transportation,1957-03-04,N/A
+NTAP,Information Technology,"Technology Hardware, Storage & Peripherals",1999-06-25,N/A
+NTRS,Financials,Asset Management & Custody Banks,1998-01-30,N/A
+NUE,Materials,Steel,1985-04-30,N/A
+NVDA,Information Technology,Semiconductors,2001-11-30,N/A
+NVR,Consumer Discretionary,Homebuilding,2019-09-26,N/A
+NWS,Communication Services,Publishing,2015-09-18,N/A
+NWSA,Communication Services,Publishing,2013-08-01,N/A
+NXPI,Information Technology,Semiconductors,2021-03-22,N/A
+O,Real Estate,Retail REITs,2015-04-07,N/A
+ODFL,Industrials,Cargo Ground Transportation,2019-12-09,N/A
+OKE,Energy,Oil & Gas Storage & Transportation,2010-03-15,N/A
+OMC,Communication Services,Advertising,1997-12-31,N/A
+ON,Information Technology,Semiconductors,2022-06-21,N/A
+ORCL,Information Technology,Application Software,1989-08-31,N/A
+ORLY,Consumer Discretionary,Automotive Retail,2009-03-27,N/A
+OXY,Energy,Oil & Gas Exploration & Production,1957-03-04,N/A
+PANW,Information Technology,Systems Software,2023-06-20,N/A
+PAYX,Industrials,Human Resource & Employment Services,1998-10-01,N/A
+PCAR,Industrials,Construction Machinery & Heavy Transportation Equipment,1980-12-31,N/A
+PCG,Utilities,Multi-Utilities,2022-10-03,N/A
+PEG,Utilities,Electric Utilities,1957-03-04,N/A
+PEP,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1957-03-04,N/A
+PFE,Health Care,Pharmaceuticals,1957-03-04,N/A
+PFG,Financials,Life & Health Insurance,2002-07-22,N/A
+PG,Consumer Staples,Personal Care Products,1957-03-04,N/A
+PGR,Financials,Property & Casualty Insurance,1997-08-04,N/A
+PH,Industrials,Industrial Machinery & Supplies & Components,1985-11-30,N/A
+PHM,Consumer Discretionary,Homebuilding,1984-04-30,N/A
+PKG,Materials,Paper & Plastic Packaging Products & Materials,2017-07-26,N/A
+PLD,Real Estate,Industrial REITs,2003-07-17,N/A
+PM,Consumer Staples,Tobacco,2008-03-31,N/A
+PNC,Financials,Diversified Banks,1988-04-30,N/A
+PNR,Industrials,Industrial Machinery & Supplies & Components,2012-10-01,N/A
+PNW,Utilities,Multi-Utilities,1999-10-04,N/A
+PODD,Health Care,Health Care Equipment,2023-03-15,N/A
+POOL,Consumer Discretionary,Distributors,2020-10-07,N/A
+PPG,Materials,Specialty Chemicals,1957-03-04,N/A
+PPL,Utilities,Electric Utilities,2001-10-01,N/A
+PRU,Financials,Life & Health Insurance,2002-07-22,N/A
+PSA,Real Estate,Self-Storage REITs,2005-08-19,N/A
+PSKY,Communication Services,Movies & Entertainment,1994-09-30,N/A
+PSX,Energy,Oil & Gas Refining & Marketing,2012-05-01,N/A
+PTC,Information Technology,Application Software,2021-04-20,N/A
+PWR,Industrials,Construction & Engineering,2009-07-01,N/A
+PYPL,Financials,Transaction & Payment Processing Services,2015-07-20,N/A
+QCOM,Information Technology,Semiconductors,1999-07-22,N/A
+RCL,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",2014-12-05,N/A
+REG,Real Estate,Retail REITs,2017-03-02,N/A
+REGN,Health Care,Biotechnology,2013-05-01,N/A
+RF,Financials,Regional Banks,1998-08-28,N/A
+RJF,Financials,Investment Banking & Brokerage,2017-03-20,N/A
+RL,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2007-02-02,N/A
+RMD,Health Care,Health Care Equipment,2017-07-26,N/A
+ROK,Industrials,Electrical Components & Equipment,2000-03-12,N/A
+ROL,Industrials,Environmental & Facilities Services,2018-10-01,N/A
+ROP,Information Technology,Electronic Equipment & Instruments,2009-12-23,N/A
+ROST,Consumer Discretionary,Apparel Retail,2009-12-21,N/A
+RSG,Industrials,Environmental & Facilities Services,2008-12-05,N/A
+RTX,Industrials,Aerospace & Defense,1957-03-04,N/A
+RVTY,Health Care,Health Care Equipment,1985-05-31,N/A
+SATS,Communication Services,Wireless Telecommunication Services,2026-03-23,N/A
+SBAC,Real Estate,Telecom Tower REITs,2017-09-01,N/A
+SBUX,Consumer Discretionary,Restaurants,2000-06-07,N/A
+SCHW,Financials,Investment Banking & Brokerage,1997-06-02,N/A
+SHW,Materials,Specialty Chemicals,1964-06-30,N/A
+SJM,Consumer Staples,Packaged Foods & Meats,2008-11-06,N/A
+SLB,Energy,Oil & Gas Equipment & Services,1957-03-04,N/A
+SMCI,Information Technology,"Technology Hardware, Storage & Peripherals",2024-03-18,N/A
+SNA,Industrials,Industrial Machinery & Supplies & Components,1982-09-30,N/A
+SNPS,Information Technology,Application Software,2017-03-16,N/A
+SO,Utilities,Electric Utilities,1957-03-04,N/A
+SPG,Real Estate,Retail REITs,2002-06-26,N/A
+SPGI,Financials,Financial Exchanges & Data,1957-03-04,N/A
+SRE,Utilities,Multi-Utilities,2017-03-17,N/A
+STE,Health Care,Health Care Equipment,2019-12-23,N/A
+STLD,Materials,Steel,2022-12-22,N/A
+STT,Financials,Asset Management & Custody Banks,2003-03-14,N/A
+STX,Information Technology,"Technology Hardware, Storage & Peripherals",2012-07-02,N/A
+STZ,Consumer Staples,Distillers & Vintners,2005-07-01,N/A
+SW,Materials,Paper & Plastic Packaging Products & Materials,2024-07-08,N/A
+SWK,Industrials,Industrial Machinery & Supplies & Components,1982-09-30,N/A
+SWKS,Information Technology,Semiconductors,2015-03-12,N/A
+SYF,Financials,Consumer Finance,2015-11-18,N/A
+SYK,Health Care,Health Care Equipment,2000-12-12,N/A
+SYY,Consumer Staples,Food Distributors,1986-12-31,N/A
+T,Communication Services,Integrated Telecommunication Services,1983-11-30,N/A
+TAP,Consumer Staples,Brewers,1976-06-30,N/A
+TDG,Industrials,Aerospace & Defense,2016-06-03,N/A
+TDY,Information Technology,Electronic Equipment & Instruments,2020-06-22,N/A
+TECH,Health Care,Life Sciences Tools & Services,2021-08-30,N/A
+TEL,Information Technology,Electronic Manufacturing Services,2011-10-17,N/A
+TER,Information Technology,Semiconductor Materials & Equipment,2020-09-21,N/A
+TFC,Financials,Diversified Banks,1997-12-04,N/A
+TGT,Consumer Staples,Consumer Staples Merchandise Retail,1976-12-31,N/A
+TJX,Consumer Discretionary,Apparel Retail,1985-09-30,N/A
+TKO,Communication Services,Movies & Entertainment,2025-03-24,N/A
+TMO,Health Care,Life Sciences Tools & Services,2004-08-03,N/A
+TMUS,Communication Services,Wireless Telecommunication Services,2019-07-15,N/A
+TPL,Energy,Oil & Gas Exploration & Production,2024-11-26,N/A
+TPR,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",2004-09-01,N/A
+TRGP,Energy,Oil & Gas Storage & Transportation,2022-10-12,N/A
+TRMB,Information Technology,Application Software,2021-01-21,N/A
+TROW,Financials,Asset Management & Custody Banks,2019-07-29,N/A
+TRV,Financials,Property & Casualty Insurance,2002-08-21,N/A
+TSCO,Consumer Discretionary,Other Specialty Retail,2014-01-24,N/A
+TSLA,Consumer Discretionary,Automobile Manufacturers,2020-12-21,N/A
+TSN,Consumer Staples,Packaged Foods & Meats,2005-08-10,N/A
+TT,Industrials,Building Products,2010-11-17,N/A
+TTWO,Communication Services,Interactive Home Entertainment,2018-03-19,N/A
+TXN,Information Technology,Semiconductors,2001-03-12,N/A
+TXT,Industrials,Aerospace & Defense,1978-12-31,N/A
+TYL,Information Technology,Application Software,2020-06-22,N/A
+UAL,Industrials,Passenger Airlines,2015-09-03,N/A
+UDR,Real Estate,Multi-Family Residential REITs,2016-03-07,N/A
+UHS,Health Care,Health Care Facilities,2014-09-20,N/A
+ULTA,Consumer Discretionary,Other Specialty Retail,2016-04-18,N/A
+UNH,Health Care,Managed Health Care,1994-07-01,N/A
+UNP,Industrials,Rail Transportation,1957-03-04,N/A
+UPS,Industrials,Air Freight & Logistics,2002-07-22,N/A
+URI,Industrials,Trading Companies & Distributors,2014-09-20,N/A
+USB,Financials,Diversified Banks,1999-11-01,N/A
+V,Financials,Transaction & Payment Processing Services,2009-12-21,N/A
+VEEV,Health Care,Health Care Technology,2026-05-07,N/A
+VLO,Energy,Oil & Gas Refining & Marketing,2002-12-20,N/A
+VMC,Materials,Construction Materials,1999-06-30,N/A
+VRSK,Industrials,Research & Consulting Services,2015-10-08,N/A
+VRSN,Information Technology,Internet Services & Infrastructure,2006-02-01,N/A
+VRTX,Health Care,Biotechnology,2013-09-23,N/A
+VTR,Real Estate,Health Care REITs,2009-03-04,N/A
+VTRS,Health Care,Pharmaceuticals,2004-04-23,N/A
+VZ,Communication Services,Integrated Telecommunication Services,1983-11-30,N/A
+WAB,Industrials,Construction Machinery & Heavy Transportation Equipment,2019-02-27,N/A
+WAT,Health Care,Life Sciences Tools & Services,2002-01-02,N/A
+WBD,Communication Services,Broadcasting,2022-04-11,N/A
+WDAY,Information Technology,Application Software,2024-12-23,N/A
+WDC,Information Technology,"Technology Hardware, Storage & Peripherals",2009-07-01,N/A
+WEC,Utilities,Electric Utilities,2008-10-31,N/A
+WELL,Real Estate,Health Care REITs,2009-01-30,N/A
+WFC,Financials,Diversified Banks,1976-06-30,N/A
+WM,Industrials,Environmental & Facilities Services,1998-08-31,N/A
+WMB,Energy,Oil & Gas Storage & Transportation,1975-03-31,N/A
+WMT,Consumer Staples,Consumer Staples Merchandise Retail,1982-08-31,N/A
+WRB,Financials,Property & Casualty Insurance,2019-12-05,N/A
+WSM,Consumer Discretionary,Homefurnishing Retail,2025-03-24,N/A
+WST,Health Care,Health Care Supplies,2020-05-22,N/A
+WTW,Financials,Insurance Brokers,2016-01-05,N/A
+WY,Real Estate,Timber REITs,1979-10-01,N/A
+WYNN,Consumer Discretionary,Casinos & Gaming,2008-11-14,N/A
+XEL,Utilities,Multi-Utilities,1957-03-04,N/A
+XOM,Energy,Integrated Oil & Gas,1957-03-04,N/A
+XYL,Industrials,Industrial Machinery & Supplies & Components,2011-11-01,N/A
+XYZ,Financials,Transaction & Payment Processing Services,2025-07-23,N/A
+YUM,Consumer Discretionary,Restaurants,1997-10-06,N/A
+ZBH,Health Care,Health Care Equipment,2001-08-07,N/A
+ZBRA,Information Technology,Electronic Equipment & Instruments,2019-12-23,N/A
+ZTS,Health Care,Pharmaceuticals,2013-06-21,N/A

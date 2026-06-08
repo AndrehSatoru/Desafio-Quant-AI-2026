@@ -53,7 +53,7 @@ A seguir está o plano de execução detalhado, com prazos, objetivos e entregá
 
 ### Critérios de seleção
 - Excluir ADRs
-- Excluir ativos sem histórico mínimo de 5 anos
+- Excluir ativos sem histórico mínimo de 10 anos
 - Excluir empresas com liquidez insuficiente
 
 ### Resultado esperado
@@ -72,7 +72,7 @@ A seguir está o plano de execução detalhado, com prazos, objetivos e entregá
 4. Filtrar ativos que não atendem aos critérios, mantendo a lógica de sobrevivência.
    - Remover ADRs e ETFs que não fazem parte do índice tradicional.
    - Para evitar viés de sobrevivência, não usar apenas a lista atual de componentes.
-   - Verificar histórico de preço para pelo menos 5 anos sempre que possível, mas registrar os ativos que puderam ser usados apenas parcialmente devido a saídas ou deslistagens.
+   - Verificar histórico de preço para pelo menos 10 anos sempre que possível, mas registrar os ativos que puderam ser usados apenas parcialmente devido a saídas ou deslistagens.
    - Avaliar liquidez usando volume médio diário ou dados de free-float disponíveis ao longo do período em que cada ativo esteve no índice.
 5. Validar o universo resultante.
    - Confirmar se o universo inclui ativos que saíram ou foram deslistados e se suas exclusões estão documentadas.
@@ -82,13 +82,17 @@ A seguir está o plano de execução detalhado, com prazos, objetivos e entregá
    - Incluir uma nota explicando como o viés de sobrevivência foi tratado.
 
 ### Checklist de entrega
-- [ ] Fonte histórica da composição do S&P 500 identificada
-- [ ] `universo.csv` criado com colunas corretas
-- [ ] Constituintes atuais e históricos considerados
-- [ ] Histórico mínimo de 5 anos verificado quando aplicável
-- [ ] Filtro de liquidez aplicado ao período relevante de cada ativo
-- [ ] Total final de ativos validado entre 400 e 500
-- [ ] Registro de exclusões e tratamento do viés de sobrevivência documentados
+- [x] Fonte histórica da composição do S&P 500 identificada
+- [x] `universo.csv` criado com colunas corretas
+- [x] Constituintes atuais e históricos considerados
+- [x] Histórico mínimo de 10 anos verificado quando aplicável
+- [x] Filtro de liquidez aplicado ao período relevante de cada ativo
+- [x] Total final de ativos validado entre 400 e 500
+- [x] Registro de exclusões e tratamento do viés de sobrevivência documentados
+
+> **Status (08/06/2026):** universo final com **467 ativos** (503 constituintes − 36
+> sem histórico de 10 anos). Reproduzir com `python scripts/etapa1_universo.py`.
+> Detalhes em [NOTAS_ETAPA1.md](NOTAS_ETAPA1.md).
 
 ---
 
@@ -122,7 +126,7 @@ A seguir está o plano de execução detalhado, com prazos, objetivos e entregá
 - Objetivo: deixar a base pronta para análise e regressão
 
 ### Passos
-1. Remover ativos com menos de 5 anos de histórico
+1. Remover ativos com menos de 10 anos de histórico
 2. Remover ativos com mais de 5% de observações faltantes
 3. Sincronizar calendários para que todos os ativos tenham as mesmas datas
 4. Verificar outliers extremos (por exemplo, retorno > ±40%) e investigar casos suspeitos
